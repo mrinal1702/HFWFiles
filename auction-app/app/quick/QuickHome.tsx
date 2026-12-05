@@ -28,10 +28,15 @@ const STATUS_LABEL: Record<QuickGame["status"], { text: string; cls: string }> =
   cancelled: { text: "Cancelled", cls: "bg-slate-100 text-slate-600" },
 };
 
-const HOW_IT_WORKS =
-  "2–4 friends, one real Premier League match. Everyone has 100 to spend on up to 5 players from the two clubs. " +
-  "Bids open at 5 and go up by at least 1. Each bid restarts that player's 2-minute clock; the whole auction ends after 20 minutes " +
-  "(or as soon as everyone presses \"I'm done\"). After full time, your players score with the normal HFW points — highest total wins.";
+const HOW_IT_WORKS = [
+  "Short auction",
+  "5 player squads",
+  "2 minute rolling deadlines",
+  "100m budget",
+  "2-4 people can play",
+  "No formation requirement",
+  "HFW point scoring system",
+].join("\n");
 
 export function QuickHome({ userId }: { userId: string }) {
   const router = useRouter();
@@ -114,9 +119,9 @@ export function QuickHome({ userId }: { userId: string }) {
       <div>
         <div className="flex items-center gap-2">
           <h1 className="text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">Quick Auction</h1>
-          <InfoTip text={HOW_IT_WORKS} label="How Quick Auction works" wide />
+          <InfoTip text={HOW_IT_WORKS} label="How Quick Auction works" />
         </div>
-        <p className="mt-2 text-sm text-slate-600">A 20-minute auction on one real match. Separate from your long auctions.</p>
+        <p className="mt-2 text-sm text-slate-600">A short auction with 2 minute rolling deadlines and 5 player squads for 1 fixture, to be played by 2-4 players.</p>
       </div>
 
       {actionError ? (
