@@ -233,7 +233,7 @@ function Lobby({ data, userId }: { data: GameData; userId: string }) {
   const [busy, setBusy] = useState<"start" | "leave" | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
-  const empty = Math.max(0, game.max_seats - seats.length);
+  const roomLeft = seats.length < game.max_seats;
 
   async function act(kind: "start" | "leave") {
     if (kind === "leave" && isHost && !window.confirm("Cancel this game for everyone?")) return;
@@ -290,8 +290,8 @@ function Lobby({ data, userId }: { data: GameData; userId: string }) {
 
       <section>
         <h2 className="flex items-center gap-2 text-lg font-semibold text-slate-900">
-          Players {seats.length}/{game.max_seats}
-          <InfoTip text="The host starts the game when everyone is in (at least 2 players). Everyone then sees 3-2-1-GO at the same moment." />
+          Players ({seats.length})
+          <InfoTip text={`2 to ${game.max_seats} players. The host starts whenever everyone is in (at least 2). Everyone then sees 3-2-1-GO at the same moment.`} />
         </h2>
         <ul className="mt-3 grid gap-2 sm:grid-cols-2">
           {seats.map((s) => (
@@ -308,11 +308,11 @@ function Lobby({ data, userId }: { data: GameData; userId: string }) {
               ) : null}
             </li>
           ))}
-          {Array.from({ length: empty }, (_, i) => (
-            <li key={`empty-${i}`} className="rounded-xl border border-dashed border-slate-300 px-4 py-3 text-sm text-slate-400">
-              Waiting for a player…
+          {roomLeft ? (
+            <li className="rounded-xl border border-dashed border-slate-300 px-4 py-3 text-sm text-slate-400">
+              Waiting for friends to join… (up to {game.max_seats} players)
             </li>
-          ))}
+          ) : null}
         </ul>
       </section>
 

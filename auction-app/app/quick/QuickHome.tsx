@@ -39,7 +39,6 @@ export function QuickHome({ userId }: { userId: string }) {
   const [games, setGames] = useState<MyGame[] | null>(null);
   const [now, setNow] = useState(0); // database time at last load (for the 25-minute cut-off)
   const [loadError, setLoadError] = useState<string | null>(null);
-  const [seatsFor, setSeatsFor] = useState<Record<number, number>>({});
   const [busy, setBusy] = useState<string | null>(null);
   const [actionError, setActionError] = useState<string | null>(null);
   const [code, setCode] = useState("");
@@ -80,7 +79,7 @@ export function QuickHome({ userId }: { userId: string }) {
     try {
       const res = await rpc<{ game_id: string }>("create_game", {
         p_fixture_id: fixtureId,
-        p_max_seats: seatsFor[fixtureId] ?? 4,
+        p_max_seats: 4, // always room for 4; the host starts whenever 2+ are in
       });
       router.push(`/quick/${res.game_id}`);
     } catch (e) {
@@ -177,7 +176,6 @@ export function QuickHome({ userId }: { userId: string }) {
           {(fixtures ?? []).map((f) => {
             const closesAt = new Date(f.kickoff_at).getTime() - LATEST_START_MS;
             const tooLate = now > closesAt;
-            const seats = seatsFor[f.id] ?? 4;
             return (
               <li
                 key={f.id}
@@ -192,19 +190,6 @@ export function QuickHome({ userId }: { userId: string }) {
                     <p className="mt-0.5 text-xs text-slate-500">Kickoff {formatKickoff(f.kickoff_at)}</p>
                   </div>
                   <div className="flex items-center gap-2">
-                    <label className="flex items-center gap-1 text-xs text-slate-600">
-                      Players
-                      <select
-                        value={seats}
-                        onChange={(e) => setSeatsFor((s) => ({ ...s, [f.id]: Number(e.target.value) }))}
-                        className="min-h-10 rounded-lg border border-slate-300 bg-white px-2 text-base text-slate-900"
-                        disabled={tooLate}
-                      >
-                        <option value={2}>2</option>
-                        <option value={3}>3</option>
-                        <option value={4}>4</option>
-                      </select>
-                    </label>
                     <button
                       type="button"
                       onClick={() => void createGame(f.id)}
