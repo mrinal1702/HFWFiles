@@ -27,6 +27,7 @@ account and display name/avatar are shared. Points, squads, budgets and games ne
 | Bidding | **All at once.** Anyone can open bidding on any unsold player at any time; many players are live together |
 | Latest start | Host can't start a game later than **25 min before kickoff** |
 | Screen | **One page** while the game runs: main clock, sortable list of players with current bid, leader and their own countdown, bid button. No separate "my team" pages during the game |
+| Finish early ("I'm done") | A player can finish bidding once they lead **no** live bids (every bid of theirs has been decided). A confirm box warns they can't bid again. Once **every** player has finished, the game ends straight away — nobody waits for the 20-minute clock. Players who finish can still watch the others. Button label: **"I'm done"**; confirm box: "You won't be able to place any more bids. Finish now?" (Added 5 Dec 2026; `003_finish_early.sql` applied and tested the same day.) |
 | Not in this game | Transfers, releases, rebuys, gameweeks, formations |
 | Winner | Highest squad total. **Tie-break:** compare each tied manager's best player score; if still tied, 2nd best, then 3rd… (an empty slot counts as 0). Joint winners only if every slot is equal |
 | Scoring | Commissioner scores the match locally after full time (same HFW scoring) → results appear in every game on that fixture |
@@ -124,7 +125,7 @@ Fixture files (uploaded lists + scoring output) are described in
 | 1 ✅ | Fixture data: player-list format + scoring wrapper into `quick-fantasy/data/` | Done 23 Nov 2026: Liverpool v Forest (EPL MW2) scored byte-identical to `score_match.py`, zero changes outside `quick-fantasy/` |
 | 2 ✅ | `quick` schema, tables, row-level security, fixture upload script | Done 23 Nov 2026: `001_quick_schema.sql` applied, `quick` exposed; test fixture uploaded (56 players, 56 scores); UCL fingerprint identical before/after; logged-out access blocked |
 | 3 ✅ | Game functions (create / join / start / bid / settle / results) + tests | Done 5 Dec 2026: `002_game_functions.sql` applied; `002_test_game.sql` (simulated 4-player game, self-cleaning) all ok; UCL fingerprint identical before/after; no test data left |
-| 4 | `/quick` pages: fixture list, lobby, 3-2-1 countdown, one-page auction room, squads/results, quick profile | 4 browsers play a full game against a past match (preview deploy first) |
+| 4 (in progress) | `/quick` pages: fixture list, lobby, 3-2-1 countdown, one-page auction room, squads/results, quick profile | 5 Dec 2026: screens built on branch `ui/quick-auction-tab` (`auction-app/app/quick/`, `lib/quick/`). 2-account test round on Chelsea v Liverpool (test fixture) played end to end: lobby, GO, live bids, "I'm done", scores published, results correct (114 v 70); UCL fingerprint identical. Bid box starts empty (typing 5 bids 5). Still to do: phone test via preview link, quick profile, remove test fixtures, deploy |
 | 5 | Live dry run on a real PL fixture | Bids before kickoff, winner shown after full time |
 | 6 | (Later) Solo vs bots, multi-fixture games, more than 4 players | — |
 
@@ -134,6 +135,16 @@ Fixture files (uploaded lists + scoring output) are described in
   Quick Fantasy always scores with the current engine, and that's expected.
 - Player lists must be current. In the test match, 3 players who played weren't in the August
   EPL pool (club moves). For real fixtures, upload fresh club lists close to match day.
+
+## Site placement (agreed 5 Dec 2026)
+- **Never inside or mixed with the long auctions.** No link, card or menu item on any `/auctions/…`
+  page, and no Quick Fantasy card in the dashboard's "Your auctions" list.
+- Single entry point: a **"Quick Auction"** tab with a small amber **NEW** label, right after
+  **Active Auctions** in the top menu (dashboard / archives / auction history). It opens `/quick`,
+  where everything else lives. Built in the sandbox on branch `ui/quick-auction-tab`; approved
+  look, not deployed yet.
+- Fixtures/player lists are uploaded by the agent with `quick-fantasy/scripts/` (no upload page
+  on the site for now).
 
 ## Still to hash out
 - **Quick profile:** what it shows (games played, wins, best squad, history?) and where it sits

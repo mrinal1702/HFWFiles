@@ -8,6 +8,8 @@ own `quick` schema. Nothing here reads or writes the main game's `public` tables
 | `001_quick_schema.sql` | Schema, 8 tables, access rules, live updates | Commissioner, once, in the SQL Editor |
 | `002_game_functions.sql` | Game actions: create / join / leave / start / bid / settle / results | Commissioner, SQL Editor |
 | `002_test_game.sql` | Simulated 4-player game with throwaway logins; undoes itself; prints PASS/FAIL | Commissioner, SQL Editor (after 002) |
+| `003_finish_early.sql` | "I'm done": finish bidding once you lead no live bids; game ends when everyone has finished | Commissioner, SQL Editor |
+| `003_test_finish_early.sql` | Self-cleaning test of finishing early; prints PASS/FAIL | Commissioner, SQL Editor (after 003) |
 | `ucl-fingerprint.sql` | Read-only snapshot of UCL auctions 10–13 | Agent, before + after every migration |
 | `snapshots/` | Saved before/after snapshots | — |
 

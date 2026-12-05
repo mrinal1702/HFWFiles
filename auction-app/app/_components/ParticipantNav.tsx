@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 type ParticipantNavProps = {
-  active: "active-auctions" | "archives" | "auction-history";
+  active: "active-auctions" | "quick-auction" | "archives" | "auction-history";
 };
 
 export function ParticipantNav({ active }: ParticipantNavProps) {
@@ -20,6 +20,18 @@ export function ParticipantNav({ active }: ParticipantNavProps) {
     >
       <Link href="/dashboard" className={linkClass("active-auctions")}>
         Active Auctions
+      </Link>
+      {/* Quick Fantasy (separate 20-min game, own `quick` schema) — never linked from auction pages. */}
+      <Link href="/quick" className={`${linkClass("quick-auction")} gap-1.5`}>
+        Quick Auction
+        <span
+          className={[
+            "rounded-full px-1.5 py-0.5 text-[10px] font-bold uppercase leading-none tracking-wide",
+            active === "quick-auction" ? "bg-white text-sky-700" : "bg-amber-400 text-amber-950",
+          ].join(" ")}
+        >
+          New
+        </span>
       </Link>
       <Link href="/archives" className={linkClass("archives")}>
         Archives

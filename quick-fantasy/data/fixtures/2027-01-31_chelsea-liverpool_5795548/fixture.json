@@ -1,0 +1,28 @@
+{
+  "test_fixture": true,
+  "real_kickoff_utc": "2026-12-05T12:30:00Z",
+  "note": "TEST ONLY: kickoff_utc is made up so games can be created. Remove before launch.",
+  "fotmob_match_id": 5795548,
+  "home_team": "Chelsea",
+  "home_team_id": 8455,
+  "away_team": "Liverpool",
+  "away_team_id": 8650,
+  "kickoff_utc": "2027-01-31T15:00:00Z",
+  "status": "scored",
+  "players": {
+    "Chelsea": 24,
+    "Liverpool": 25
+  },
+  "player_list_sources": [
+    "Chelsea.csv",
+    "Liverpool.csv"
+  ],
+  "built_at": "2026-12-05T15:35:35Z",
+  "scored_at": "2026-12-05T15:35:50Z",
+  "score_summary": {
+    "final_points_rows": 38,
+    "pool_players": 49,
+    "pool_players_who_played": 37,
+    "scored_but_not_in_pool": 1
+  }
+}

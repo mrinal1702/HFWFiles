@@ -38,3 +38,10 @@ It prints anyone who played but wasn't in the player list (nobody could have own
 | Folder | Note |
 |--------|------|
 | `2026-08-29_liverpool-nottingham-forest_5795431` | **Test fixture** (past EPL MW2 match, pool from the EPL 26/27 master list) for building/testing the game |
+| `2027-01-31_chelsea-liverpool_5795548` | **Test fixture — remove before launch.** Real match Chelsea 3–0 Liverpool (5 Dec 2026, 12:30 UTC) with a made-up kickoff (31 Jan 2027) so test games can be created. Squads fetched 5 Dec (`data/squads/2026-12-05/`). Uploaded `--players-only`; scored locally, scores published after the test round |
+
+**Squad lists:** `python quick-fantasy/scoring/fetch_squads.py <FotMob squad URL> [<URL> …]` →
+`data/squads/<date>/<Club>.csv` (FotMob ids, mapped positions, coaches dropped).
+
+**Before launch:** delete test fixtures from `quick.fixtures` (cascades to their players/scores)
+and their folders here.

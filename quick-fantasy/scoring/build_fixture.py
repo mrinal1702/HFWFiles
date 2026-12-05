@@ -62,6 +62,9 @@ def main() -> None:
     ap.add_argument("--kickoff", required=True, help="ISO time with offset, e.g. 2026-12-05T17:30:00+00:00")
     ap.add_argument("--players", type=Path, nargs="+", required=True)
     ap.add_argument("--force", action="store_true", help="allow rebuilding a fixture that was already scored")
+    ap.add_argument("--test-real-kickoff",
+                    help="TEST FIXTURE: the match's real kickoff (ISO). --kickoff is then a made-up future time so "
+                         "games can be created for an already-played match. Remove test fixtures before launch.")
     args = ap.parse_args()
 
     kickoff = datetime.fromisoformat(args.kickoff)
@@ -119,7 +122,11 @@ def main() -> None:
         w.writerows(ordered)
 
     per_club = {c: sum(1 for p in ordered if p["team_name"] == c) for c in clubs}
-    write_json(meta_path, {
+    test_info = {}
+    if args.test_real_kickoff:
+        test_info = {"test_fixture": True, "real_kickoff_utc": args.test_real_kickoff,
+                     "note": "TEST ONLY: kickoff_utc is made up so games can be created. Remove before launch."}
+    write_json(meta_path, test_info | {
         "fotmob_match_id": args.match_id,
         "home_team": args.home,
         "home_team_id": team_ids[args.home],

@@ -38,6 +38,8 @@ export async function middleware(request: NextRequest) {
     path === "/dashboard" ||
     path === "/archives" ||
     path === "/auction-history" ||
+    path === "/quick" ||
+    path.startsWith("/quick/") ||
     path === "/meme-builds" ||
     path === "/create-auction" ||
     path === "/auctions" ||
@@ -62,6 +64,8 @@ export const config = {
     "/dashboard",
     "/archives",
     "/auction-history",
+    "/quick",
+    "/quick/:path*",
     "/meme-builds",
     "/create-auction",
     "/auctions",

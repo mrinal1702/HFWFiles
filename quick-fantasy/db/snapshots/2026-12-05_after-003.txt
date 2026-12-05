@@ -1,0 +1,12 @@
+UCL fingerprint taken 2026-12-05, AFTER 003_finish_early.sql + 003_test_finish_early.sql
+
+Result: all parts identical to 2026-12-05_before-003.txt
+(auction_bids cd15d062…, auction_lots f14536ef…, auction_teams c1446cc4…, auction_users da679895…,
+Auctions 10-13 ff5825eb…, gameweek_squads 5310f969…, auction_leaderboard 3627577e…,
+Player_Scores GW300+ 3828cf7f…, profiles 5106215e… (67), public structure 9007f6d0…).
+
+Other checks:
+- quick.finish_bidding exists, browser-callable; game_seats.finished_at present; place_bid has the "finished" check
+- test leftovers: test fixtures 999000001/999000002 = 0, qf-test logins = 0, games = 0
+- game_bids sequence 12 → 14 = exactly the 2 successful bids the 003 test places (test ran to the end)
+- user reported every row ok = true

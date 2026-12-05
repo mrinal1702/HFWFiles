@@ -74,6 +74,9 @@ function findFixture(ref) {
 async function main() {
   const args = process.argv.slice(2);
   const dryRun = args.includes("--dry-run");
+  // --players-only: upload the match + player list as OPEN (no scores), even if the folder is scored.
+  // Used for test fixtures: play first, then re-run without the flag to publish scores + results.
+  const playersOnly = args.includes("--players-only");
   const ref = args.find((a) => !a.startsWith("--"));
   if (!ref) throw new Error("Usage: node quick-fantasy/scripts/upload-fixture.mjs <match id | folder> [--dry-run]");
 
@@ -88,7 +91,7 @@ async function main() {
     team_name: p.team_name,
     position: p.position,
   }));
-  const scored = meta.status === "scored" && fs.existsSync(path.join(folder, "scores.csv"));
+  const scored = !playersOnly && meta.status === "scored" && fs.existsSync(path.join(folder, "scores.csv"));
   const scores = scored
     ? parseCsv(fs.readFileSync(path.join(folder, "scores.csv"), "utf8")).map((s) => ({
         fixture_id: matchId,
