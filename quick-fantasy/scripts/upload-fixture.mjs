@@ -7,7 +7,8 @@
  * Reads quick-fantasy/data/fixtures/<…>/fixture.json + players.csv (+ scores.csv once scored) and:
  *   - upserts quick.fixtures (kickoff, clubs, status)
  *   - upserts quick.fixture_players; removes players no longer in the list (unless already bid on)
- *   - if scored: upserts quick.fixture_scores and marks the fixture scored
+ *   - if scored: upserts quick.fixture_scores, marks the fixture scored, and runs
+ *     quick.compute_results → every game on this match gets its final standings
  * Re-running is safe. Uses NEXT_PUBLIC_SUPABASE_URL + SUPABASE_SERVICE_ROLE_KEY from auction-app/.env.local.
  */
 import fs from "node:fs";
@@ -156,6 +157,20 @@ async function main() {
     db.from("fixture_scores").select("*", { count: "exact", head: true }).eq("fixture_id", matchId),
   ]);
   console.log(`Uploaded → quick.fixtures ${matchId}: ${pCount} players, ${sCount} scores in the database.`);
+
+  // Scored → work out the winner of every game on this match (re-running is safe).
+  if (scored) {
+    const res = await db.rpc("compute_results", { p_fixture_id: matchId });
+    if (res.error) {
+      if (/compute_results/.test(res.error.message) && /find|exist/i.test(res.error.message)) {
+        console.log("  (results not computed: run db/002_game_functions.sql first)");
+      } else {
+        throw new Error(`compute results: ${res.error.message}`);
+      }
+    } else {
+      console.log(`  results: ${res.data.games_finalized} game(s) finalized on this match.`);
+    }
+  }
 }
 
 main().catch((e) => { console.error(e.message || e); process.exit(1); });

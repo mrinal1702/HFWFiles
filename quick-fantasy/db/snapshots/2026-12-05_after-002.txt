@@ -1,0 +1,10 @@
+UCL fingerprint (db/ucl-fingerprint.sql) taken 2026-12-05, AFTER 002_game_functions.sql + 002_test_game.sql
+
+Result: all 12 parts identical to 2026-12-05_before-002.txt (incl. profiles = 67).
+
+Other checks:
+- quick functions: 14 (7 browser actions + server_time/_now callable, compute_results service-role only)
+- test leftovers: test fixture 999000001 = 0, qf-test logins = 0, games/lots/bids/results = 0
+- game_bids identity sequence at 12 = exactly the 12 successful bids the test script places,
+  i.e. the test ran through the end of bidding (rolled-back inserts still advance sequences)
+- SQL Editor "Run and enable RLS" applied only to the test's temp results table (gone after the run)

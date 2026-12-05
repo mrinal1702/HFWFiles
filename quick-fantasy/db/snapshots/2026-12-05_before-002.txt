@@ -1,0 +1,20 @@
+UCL fingerprint (db/ucl-fingerprint.sql) taken 2026-12-05, BEFORE 002_game_functions.sql + 002_test_game.sql
+
+part                                 | rows | md5
+auction_bids                         | 3426 | cd15d062658013761a7073c103f99d2a
+auction_leaderboard                  |  260 | 3627577ea7fe0162b84b110e38bd4c6e
+auction_lots                         | 3944 | f14536efee9c6e04b5ad74f763722f2c
+auction_score_breakdown              |    0 | d41d8cd98f00b204e9800998ecf8427e
+auction_teams                        |  907 | c1446cc4153a909788aef56277fe55f9
+auction_users                        |   53 | da6798950e60894c467f2ac8b20e29d9
+Auctions 10-13                       |    4 | ff5825ebf74fdbee440757720ac5c52d
+gameweek_squads                      | 4531 | 5310f96935bbd37ed36514765ea3b7d2
+Player_Scores GW300+                 | 3678 | 3828cf7f82a90f2f9ada427f872e5504
+profiles                             |   67 | 5106215045c6a58679b4fe70bbb308a1
+public tables + columns              |  238 | 9007f6d0f91cd55fcad804dfe103367e
+realtime publication (public tables) |    0 | d41d8cd98f00b204e9800998ecf8427e
+
+Note: UCL MW6 bidding is open (auctions 10–13), so auction_bids / auction_lots / auction_teams /
+auction_users can change legitimately between snapshots. Any difference is checked against
+real bidding activity before calling it a problem. profiles must stay 67 (the test's throwaway
+logins create profiles inside the rolled-back run — they must not remain).
