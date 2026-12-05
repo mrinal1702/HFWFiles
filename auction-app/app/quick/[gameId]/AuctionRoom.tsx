@@ -202,23 +202,23 @@ export function AuctionRoom({
         </p>
       ) : null}
 
-      {/* Managers */}
-      <ul className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-4">
+      {/* Managers: one swipeable strip on phones, a grid on bigger screens */}
+      <ul className="-mx-3 mt-3 flex gap-2 overflow-x-auto px-3 pb-1 sm:mx-0 sm:grid sm:grid-cols-4 sm:overflow-visible sm:px-0">
         {seats.map((s) => {
           const c = commitments(lots, s.user_id);
           return (
             <li
               key={s.user_id}
               className={[
-                "rounded-xl border px-3 py-2",
+                "min-w-[8.5rem] shrink-0 rounded-xl border px-3 py-1.5 sm:min-w-0",
                 s.user_id === userId ? "border-emerald-300 bg-emerald-50" : "border-slate-200 bg-white",
               ].join(" ")}
             >
-              <p className="flex items-center gap-1.5 truncate text-sm font-semibold text-slate-900">
+              <p className="flex items-center gap-1.5 text-sm font-semibold text-slate-900">
                 <span className="truncate">{s.user_id === userId ? "You" : s.display_name}</span>
                 {s.finished_at ? <span className="rounded bg-slate-200 px-1 text-[10px] font-bold text-slate-600">DONE</span> : null}
               </p>
-              <p className="text-xs text-slate-600">
+              <p className="whitespace-nowrap text-xs text-slate-600">
                 {c.count}/{game.squad_size} players · {game.budget - c.money} left
               </p>
             </li>
@@ -227,10 +227,15 @@ export function AuctionRoom({
       </ul>
 
       {latest.length ? (
-        <details className="mt-3 rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm" open>
-          <summary className="cursor-pointer text-xs font-semibold uppercase tracking-wide text-slate-500">Latest bids</summary>
+        <details className="mt-2 rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm">
+          <summary className="cursor-pointer truncate text-slate-700">
+            <span className="text-xs font-semibold uppercase tracking-wide text-slate-500">Latest bid </span>
+            <span className="font-medium">{nameOf(latest[0].user_id)}</span> →{" "}
+            {playerById.get(latest[0].player_id)?.player_name ?? "?"}{" "}
+            <span className="font-mono font-semibold tabular-nums">{latest[0].amount}</span>
+          </summary>
           <ul className="mt-1 space-y-0.5">
-            {latest.map((b) => (
+            {latest.slice(1).map((b) => (
               <li key={b.id} className="flex justify-between gap-2 text-slate-700">
                 <span className="truncate">
                   <span className="font-medium">{nameOf(b.user_id)}</span> → {playerById.get(b.player_id)?.player_name ?? "?"}
@@ -253,7 +258,7 @@ export function AuctionRoom({
               aria-selected={filter === f.key}
               onClick={() => setFilter(f.key)}
               className={[
-                "min-h-9 rounded-full px-3 text-sm font-medium",
+                "min-h-10 rounded-full px-3.5 text-sm font-medium",
                 filter === f.key ? "bg-sky-600 text-white" : "bg-slate-100 text-slate-700 hover:bg-sky-50",
               ].join(" ")}
             >
@@ -261,19 +266,20 @@ export function AuctionRoom({
             </button>
           ))}
         </div>
-        <div className="flex flex-wrap gap-2">
+        {/* text-base (16px) on every field so iPhones don't zoom in when you tap them */}
+        <div className="grid grid-cols-2 gap-2 sm:flex">
           <input
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             placeholder="Search player"
             aria-label="Search player"
-            className="min-h-10 min-w-0 flex-1 rounded-lg border border-slate-300 bg-white px-3 text-sm focus:border-sky-500 focus:outline-none focus:ring-2 focus:ring-sky-200"
+            className="col-span-2 min-h-11 min-w-0 flex-1 rounded-lg border border-slate-300 bg-white px-3 text-base focus:border-sky-500 focus:outline-none focus:ring-2 focus:ring-sky-200"
           />
           <select
             value={team}
             onChange={(e) => setTeam(e.target.value)}
             aria-label="Club"
-            className="min-h-10 rounded-lg border border-slate-300 bg-white px-2 text-sm"
+            className="min-h-11 rounded-lg border border-slate-300 bg-white px-2 text-base"
           >
             <option value="all">Both clubs</option>
             <option value={fixture.home_team}>{fixture.home_team}</option>
@@ -283,7 +289,7 @@ export function AuctionRoom({
             value={sort}
             onChange={(e) => setSort(e.target.value as Sort)}
             aria-label="Sort"
-            className="min-h-10 rounded-lg border border-slate-300 bg-white px-2 text-sm"
+            className="min-h-11 rounded-lg border border-slate-300 bg-white px-2 text-base"
           >
             <option value="ending">Ending soon</option>
             <option value="price">Highest bid</option>
@@ -328,93 +334,97 @@ export function AuctionRoom({
                       : "border-slate-200 bg-white",
               ].join(" ")}
             >
-              <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-                <div className="flex min-w-0 flex-1 basis-48 items-center gap-2">
-                  <span className={`w-10 shrink-0 rounded-md py-0.5 text-center text-[11px] font-bold ring-1 ${POSITION_BADGE[r.p.position]}`}>
+              {/* Phone: name on top, bid + big bid box underneath. Wider screens: one line. */}
+              <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-4">
+                <div className="flex min-w-0 flex-1 items-center gap-2">
+                  <span className={`w-11 shrink-0 rounded-md py-0.5 text-center text-xs font-bold ring-1 ${POSITION_BADGE[r.p.position]}`}>
                     {POSITION_SHORT[r.p.position]}
                   </span>
-                  <div className="min-w-0">
-                    <p className="truncate font-medium text-slate-900">{r.p.player_name}</p>
+                  <div className="min-w-0 flex-1">
+                    <p className="truncate text-base font-semibold leading-tight text-slate-900">{r.p.player_name}</p>
                     <p className="truncate text-xs text-slate-500">{r.p.team_name}</p>
                   </div>
+                  {r.state === "live" ? (
+                    <span
+                      className={[
+                        "shrink-0 rounded-md px-2 py-1 font-mono text-base font-semibold tabular-nums",
+                        r.msLeft <= 30_000 ? "animate-pulse bg-red-100 text-red-700" : "bg-slate-100 text-slate-700",
+                      ].join(" ")}
+                      title="Time left on this player"
+                    >
+                      {formatClock(r.msLeft)}
+                    </span>
+                  ) : null}
                 </div>
 
-                <div className="min-w-28 text-sm">
-                  {r.state === "available" ? (
-                    <span className="text-slate-500">Opens at {game.opening_bid}</span>
-                  ) : r.state === "live" ? (
-                    <div className="flex items-center gap-2">
-                      <div>
-                        <p className="font-mono text-lg font-bold leading-none tabular-nums text-slate-900">{r.lot!.high_bid}</p>
-                        <p className={`text-xs ${leading ? "font-semibold text-emerald-700" : outbid ? "font-semibold text-amber-800" : "text-slate-600"}`}>
+                <div className="flex items-center justify-between gap-3 sm:justify-end">
+                  <div className="min-w-0 text-sm">
+                    {r.state === "available" ? (
+                      <span className="text-slate-500">Opens at {game.opening_bid}</span>
+                    ) : r.state === "live" ? (
+                      <div className="min-w-0">
+                        <p className="font-mono text-xl font-bold leading-none tabular-nums text-slate-900">{r.lot!.high_bid}</p>
+                        <p className={`truncate text-xs ${leading ? "font-semibold text-emerald-700" : outbid ? "font-semibold text-amber-800" : "text-slate-600"}`}>
                           {leading ? "You lead" : outbid ? `Outbid · ${nameOf(r.lot!.leader_user_id)}` : nameOf(r.lot!.leader_user_id)}
                         </p>
                       </div>
-                      <span
-                        className={[
-                          "rounded-md px-1.5 py-0.5 font-mono text-sm font-semibold tabular-nums",
-                          r.msLeft <= 30_000 ? "animate-pulse bg-red-100 text-red-700" : "bg-slate-100 text-slate-700",
-                        ].join(" ")}
-                        title="Time left on this player"
-                      >
-                        {formatClock(r.msLeft)}
-                      </span>
-                    </div>
-                  ) : (
-                    <p className="text-sm text-slate-700">
-                      <span className="font-semibold">{nameOf(r.lot!.leader_user_id)}</span> · {r.lot!.high_bid}
-                    </p>
-                  )}
-                </div>
-
-                {r.state !== "sold" && !leading ? (
-                  <form
-                    className="flex items-center gap-1.5"
-                    onSubmit={(e) => {
-                      e.preventDefault();
-                      if (!canBid || !Number.isInteger(amount)) return;
-                      if (amount < min) {
-                        setRowError({ id, msg: `Bid at least ${min}.` });
-                        return;
-                      }
-                      if (amount > maxBid) {
-                        setRowError({ id, msg: `You can bid at most ${maxBid} (budget left).` });
-                        return;
-                      }
-                      void bid(id, amount);
-                    }}
-                  >
-                    {blocked ? (
-                      <span className="text-xs text-slate-500">{blocked}</span>
                     ) : (
-                      <>
-                        <input
-                          type="text"
-                          inputMode="numeric"
-                          pattern="[0-9]*"
-                          autoComplete="off"
-                          maxLength={3}
-                          value={value}
-                          placeholder={`${min}+`}
-                          onChange={(e) => {
-                            const digits = e.target.value.replace(/[^0-9]/g, "").slice(0, 3);
-                            setDrafts((d) => ({ ...d, [id]: digits }));
-                            if (rowError?.id === id) setRowError(null);
-                          }}
-                          aria-label={`Bid for ${r.p.player_name} (at least ${min})`}
-                          className="h-10 w-20 rounded-lg border border-slate-300 bg-white px-2 text-center font-mono text-base tabular-nums placeholder:text-slate-300 focus:border-sky-500 focus:outline-none focus:ring-2 focus:ring-sky-200"
-                        />
-                        <button
-                          type="submit"
-                          disabled={!canBid || pending !== null || !Number.isInteger(amount)}
-                          className="h-10 rounded-lg bg-sky-600 px-4 text-sm font-semibold text-white hover:bg-sky-700 disabled:cursor-not-allowed disabled:opacity-50"
-                        >
-                          {pending === id ? "…" : "Bid"}
-                        </button>
-                      </>
+                      <p className="text-slate-700">
+                        Sold to <span className="font-semibold">{nameOf(r.lot!.leader_user_id)}</span> · {r.lot!.high_bid}
+                      </p>
                     )}
-                  </form>
-                ) : null}
+                  </div>
+
+                  {r.state !== "sold" && !leading ? (
+                    <form
+                      className="flex shrink-0 items-center gap-2"
+                      onSubmit={(e) => {
+                        e.preventDefault();
+                        if (!canBid || !Number.isInteger(amount)) return;
+                        if (amount < min) {
+                          setRowError({ id, msg: `Bid at least ${min}.` });
+                          return;
+                        }
+                        if (amount > maxBid) {
+                          setRowError({ id, msg: `You can bid at most ${maxBid} (budget left).` });
+                          return;
+                        }
+                        void bid(id, amount);
+                      }}
+                    >
+                      {blocked ? (
+                        <span className="text-sm text-slate-500">{blocked}</span>
+                      ) : (
+                        <>
+                          <input
+                            type="text"
+                            inputMode="numeric"
+                            pattern="[0-9]*"
+                            autoComplete="off"
+                            enterKeyHint="send"
+                            maxLength={3}
+                            value={value}
+                            placeholder={`${min}+`}
+                            onChange={(e) => {
+                              const digits = e.target.value.replace(/[^0-9]/g, "").slice(0, 3);
+                              setDrafts((d) => ({ ...d, [id]: digits }));
+                              if (rowError?.id === id) setRowError(null);
+                            }}
+                            aria-label={`Bid for ${r.p.player_name} (at least ${min})`}
+                            className="h-12 w-24 rounded-lg border-2 border-slate-300 bg-white px-2 text-center font-mono text-xl font-semibold tabular-nums placeholder:font-normal placeholder:text-slate-300 focus:border-sky-500 focus:outline-none focus:ring-2 focus:ring-sky-200"
+                          />
+                          <button
+                            type="submit"
+                            disabled={!canBid || pending !== null || !Number.isInteger(amount)}
+                            className="h-12 min-w-20 rounded-lg bg-sky-600 px-5 text-base font-semibold text-white hover:bg-sky-700 disabled:cursor-not-allowed disabled:opacity-50"
+                          >
+                            {pending === id ? "…" : "Bid"}
+                          </button>
+                        </>
+                      )}
+                    </form>
+                  ) : null}
+                </div>
               </div>
               {rowError?.id === id ? (
                 <p role="alert" className="mt-1.5 text-xs font-medium text-red-700">

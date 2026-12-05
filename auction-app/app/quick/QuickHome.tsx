@@ -197,7 +197,7 @@ export function QuickHome({ userId }: { userId: string }) {
                       <select
                         value={seats}
                         onChange={(e) => setSeatsFor((s) => ({ ...s, [f.id]: Number(e.target.value) }))}
-                        className="min-h-10 rounded-lg border border-slate-300 bg-white px-2 text-sm text-slate-900"
+                        className="min-h-10 rounded-lg border border-slate-300 bg-white px-2 text-base text-slate-900"
                         disabled={tooLate}
                       >
                         <option value={2}>2</option>

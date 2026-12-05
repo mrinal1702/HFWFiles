@@ -79,7 +79,7 @@ export function GameSquads({ data, userId }: { data: GameData; userId: string })
               ].join(" ")}
             >
               <div className="flex items-start justify-between gap-2">
-                <div className="flex min-w-0 items-center gap-2">
+                <div className="flex min-w-0 flex-1 items-center gap-2">
                   {final && result ? (
                     <span
                       className={[
@@ -92,11 +92,11 @@ export function GameSquads({ data, userId }: { data: GameData; userId: string })
                   ) : null}
                   <p className="truncate font-semibold text-slate-900">{isMe ? "You" : seat.display_name}</p>
                 </div>
-                <div className="text-right">
+                <div className="shrink-0 text-right">
                   {final && result ? (
                     <p className="font-mono text-xl font-bold tabular-nums text-slate-900">{result.total} pts</p>
                   ) : null}
-                  <p className="text-xs text-slate-500">
+                  <p className="whitespace-nowrap text-xs text-slate-500">
                     {squad.length}/{game.squad_size} players · spent {spent}
                   </p>
                 </div>
