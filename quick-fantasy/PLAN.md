@@ -122,7 +122,7 @@ Fixture files (uploaded lists + scoring output) are described in
 | # | Phase | Done when |
 |---|-------|-----------|
 | 1 ✅ | Fixture data: player-list format + scoring wrapper into `quick-fantasy/data/` | Done 23 Nov 2026: Liverpool v Forest (EPL MW2) scored byte-identical to `score_match.py`, zero changes outside `quick-fantasy/` |
-| 2 | `quick` schema, tables, row-level security, fixture upload script | A fixture and its players are in `quick.*`; before/after check shows UCL 10–13 untouched |
+| 2 ✅ | `quick` schema, tables, row-level security, fixture upload script | Done 23 Nov 2026: `001_quick_schema.sql` applied, `quick` exposed; test fixture uploaded (56 players, 56 scores); UCL fingerprint identical before/after; logged-out access blocked |
 | 3 | Game functions (create / join / start / bid / settle / results) + tests | A simulated 4-person auction settles correctly, including bids racing the clock and tie-breaks |
 | 4 | `/quick` pages: fixture list, lobby, 3-2-1 countdown, one-page auction room, squads/results, quick profile | 4 browsers play a full game against a past match (preview deploy first) |
 | 5 | Live dry run on a real PL fixture | Bids before kickoff, winner shown after full time |

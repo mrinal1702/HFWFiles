@@ -27,4 +27,5 @@ then the winner is shown after full time. Full rules and build plan: [`PLAN.md`]
 | `PLAN.md` | Rules, flow, architecture, build phases, open items |
 | `data/` | Per-fixture files (uploaded player lists, FotMob JSON, FinalPoints). See `data/README.md` |
 | `scoring/` | `build_fixture.py` (club lists → fixture), `score_fixture.py` (FotMob → FinalPoints + `scores.csv`, calling `../scoring-engine/`). Commands in `data/README.md` |
-| `db/` | (planned) SQL for the `quick` schema: tables, RLS, functions, tests |
+| `db/` | SQL for the `quick` schema (`001_quick_schema.sql` …), UCL fingerprint + snapshots. Setup steps in `db/README.md` |
+| `scripts/upload-fixture.mjs` | Fixture folder → `quick.fixtures` / `fixture_players` / `fixture_scores` (service role) |

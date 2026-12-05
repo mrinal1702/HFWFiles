@@ -1,0 +1,18 @@
+UCL fingerprint (db/ucl-fingerprint.sql) taken 2026-11-23, BEFORE 001_quick_schema.sql
+
+part                                 | rows | md5
+auction_bids                         | 3384 | d3b8c70891077d7f5c53f1b8f399c2e7
+auction_leaderboard                  |  208 | 0c25ecb717e469ed1b6b40abeda9cd18
+auction_lots                         | 3940 | bb7f4272695e8fc78f54b4c709bc69aa
+auction_score_breakdown              |    0 | d41d8cd98f00b204e9800998ecf8427e
+auction_teams                        |  900 | 953f20d0249b5040e747970c313a4ffa
+auction_users                        |   53 | 77104d8a833fc808a33296b9a294d443
+Auctions 10-13                       |    4 | 048f9bf2f015401647222e02968e2769
+gameweek_squads                      | 3626 | b405c70db68ee02372e5c22e0113a6be
+Player_Scores GW300+                 | 2945 | 6abb817d8fc2c71e719f71783e3b003b
+profiles                             |   67 | 5106215045c6a58679b4fe70bbb308a1
+public tables + columns              |  238 | 9007f6d0f91cd55fcad804dfe103367e
+realtime publication (public tables) |    0 | d41d8cd98f00b204e9800998ecf8427e
+
+Note: UCL bids/teams/profiles can change legitimately between snapshots if participants are
+active (bidding, editing profiles). Any difference is checked against that before calling it a problem.
