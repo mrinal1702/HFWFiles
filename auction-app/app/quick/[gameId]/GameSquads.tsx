@@ -40,7 +40,7 @@ export function GameSquads({ data, userId }: { data: GameData; userId: string })
     <div className="mt-2 space-y-5 pb-10">
       <div>
         <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">
-          Quick Auction · {final ? "results" : "squads locked"}
+          Blitz Auction · {final ? "results" : "squads locked"}
         </p>
         <h1 className="mt-1 text-2xl font-semibold tracking-tight text-slate-900">
           {fixture.home_team} <span className="font-normal text-slate-400">v</span> {fixture.away_team}
@@ -136,7 +136,7 @@ export function GameSquads({ data, userId }: { data: GameData; userId: string })
         How the winner is decided <InfoTip text={TIE_BREAK} />
       </p>
       <Link href="/quick" className="inline-block text-sm font-medium text-sky-700 underline">
-        Play another Quick Auction
+        Play another Blitz Auction
       </Link>
     </div>
   );

@@ -176,7 +176,7 @@ export function QuickGame({ gameId, userId }: { gameId: string; userId: string }
         <p className="font-semibold text-slate-900">Game not found</p>
         <p className="mt-1 text-sm text-slate-600">It may have been cancelled, or you are not in it. Ask the host for the join code.</p>
         <Link href="/quick" className="mt-4 inline-block text-sm font-medium text-sky-700 underline">
-          Back to Quick Auction
+          Back to Blitz Auction
         </Link>
       </div>
     );
@@ -267,7 +267,7 @@ function Lobby({ data, userId }: { data: GameData; userId: string }) {
   return (
     <div className="mt-2 space-y-5">
       <div>
-        <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">Quick Auction · lobby</p>
+        <p className="text-xs font-semibold uppercase tracking-wide text-slate-500">Blitz Auction · lobby</p>
         <h1 className="mt-1 text-2xl font-semibold tracking-tight text-slate-900">
           {fixture.home_team} <span className="font-normal text-slate-400">v</span> {fixture.away_team}
         </h1>
@@ -285,7 +285,7 @@ function Lobby({ data, userId }: { data: GameData; userId: string }) {
         >
           {game.join_code}
         </button>
-        <p className="mt-2 h-4 text-xs text-slate-500">{copied ? "Copied!" : "Tap to copy. They join from the Quick Auction tab."}</p>
+        <p className="mt-2 h-4 text-xs text-slate-500">{copied ? "Copied!" : "Tap to copy. They join from the Blitz Auction tab."}</p>
       </section>
 
       <section>

@@ -9,7 +9,7 @@ export const dynamic = "force-dynamic";
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
-// One Quick Auction game: lobby → 3-2-1-GO → 20-minute bidding room → squads → results.
+// One Blitz Auction game: lobby → 3-2-1-GO → 20-minute bidding room → squads → results.
 // Everything is loaded in the browser from the `quick` schema (row-level security = seated players only).
 export default async function QuickGamePage({ params }: { params: Promise<{ gameId: string }> }) {
   const user = await getAuthUser();
@@ -27,7 +27,7 @@ export default async function QuickGamePage({ params }: { params: Promise<{ game
         href="/quick"
         className="inline-flex min-h-10 items-center gap-1 text-sm font-medium text-slate-600 hover:text-sky-800"
       >
-        <span aria-hidden>←</span> Quick Auction
+        <span aria-hidden>←</span> Blitz Auction
       </Link>
       <QuickGame gameId={gameId} userId={user.id} />
     </main>

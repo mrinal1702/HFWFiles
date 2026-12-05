@@ -1,7 +1,7 @@
 "use client";
 
 /**
- * Quick Auction (Quick Fantasy) — browser data helpers.
+ * Blitz Auction (Quick Fantasy) — browser data helpers.
  * Reads and writes ONLY the `quick` schema (never the main auction tables). All writes go through
  * the quick.* SECURITY DEFINER functions; row-level security shows a player only the games they sit in.
  */

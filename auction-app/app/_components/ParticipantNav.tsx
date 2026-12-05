@@ -23,7 +23,7 @@ export function ParticipantNav({ active }: ParticipantNavProps) {
       </Link>
       {/* Quick Fantasy (separate 20-min game, own `quick` schema) — never linked from auction pages. */}
       <Link href="/quick" className={`${linkClass("quick-auction")} gap-1.5`}>
-        Quick Auction
+        Blitz Auction
         <span
           className={[
             "rounded-full px-1.5 py-0.5 text-[10px] font-bold uppercase leading-none tracking-wide",

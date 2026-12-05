@@ -118,8 +118,8 @@ export function QuickHome({ userId }: { userId: string }) {
     <div className="space-y-8">
       <div>
         <div className="flex items-center gap-2">
-          <h1 className="text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">Quick Auction</h1>
-          <InfoTip text={HOW_IT_WORKS} label="How Quick Auction works" />
+          <h1 className="text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">Blitz Auction</h1>
+          <InfoTip text={HOW_IT_WORKS} label="How Blitz Auction works" />
         </div>
         <p className="mt-2 text-sm text-slate-600">A short auction with 2 minute rolling deadlines and 5 player squads for 1 fixture, to be played by 2-4 players.</p>
       </div>
@@ -131,7 +131,7 @@ export function QuickHome({ userId }: { userId: string }) {
       ) : null}
       {loadError ? (
         <p className="rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-800">
-          Could not load Quick Auction: <span className="font-mono text-xs">{loadError}</span>
+          Could not load Blitz Auction: <span className="font-mono text-xs">{loadError}</span>
         </p>
       ) : null}
 
