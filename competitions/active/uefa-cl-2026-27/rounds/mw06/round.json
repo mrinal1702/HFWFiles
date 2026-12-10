@@ -18,9 +18,24 @@
     "transfer_window_open": true,
     "requires_locked_game_week_id": 304
   },
-  "fixtures": [],
-  "squad_lock_state": "open",
-  "scoring_state": "not_started",
-  "publication_state": "unpublished",
+  "fixtures": [
+    {
+      "match_slug": "viking-feyenoord",
+      "fotmob_match_id": 6106419,
+      "home_team": "Viking",
+      "away_team": "Feyenoord",
+      "status": "scored"
+    },
+    {
+      "match_slug": "villarreal-sabah-fk",
+      "fotmob_match_id": 6106329,
+      "home_team": "Villarreal",
+      "away_team": "Sabah FK",
+      "status": "scored"
+    }
+  ],
+  "squad_lock_state": "locked",
+  "scoring_state": "in_progress",
+  "publication_state": "published",
   "algorithm_version": "1.0"
 }

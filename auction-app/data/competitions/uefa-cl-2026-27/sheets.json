@@ -726,6 +726,22 @@
       "gw": 5,
       "fotmob_match_id": 6106279,
       "file": "SportingCP_ManchesterUnited_FinalPoints.csv"
+    },
+    {
+      "slug": "viking-feyenoord",
+      "title": "Viking vs Feyenoord",
+      "subtitle": "UEFA Champions League · Matchweek 6",
+      "gw": 6,
+      "fotmob_match_id": 6106419,
+      "file": "Viking_Feyenoord_FinalPoints.csv"
+    },
+    {
+      "slug": "villarreal-sabah-fk",
+      "title": "Villarreal vs Sabah FK",
+      "subtitle": "UEFA Champions League · Matchweek 6",
+      "gw": 6,
+      "fotmob_match_id": 6106329,
+      "file": "Villarreal_SabahFK_FinalPoints.csv"
     }
   ]
 }

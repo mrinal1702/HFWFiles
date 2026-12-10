@@ -1,0 +1,15 @@
+{
+  "match_id": 6106329,
+  "home_team": "Villarreal",
+  "away_team": "Sabah FK",
+  "source_url": "https://www.fotmob.com/en-GB/matches/villarreal-vs-sabah-fk/5wm5ptg0#6106329:tab=stats",
+  "json_path": "competitions/active/uefa-cl-2026-27/rounds/mw06/matches/villarreal-sabah-fk/intermediates/Villarreal_Vs_SabahFK.json",
+  "visual_links": {
+    "match_page": "https://www.fotmob.com/en-GB/matches/villarreal-vs-sabah-fk/5wm5ptg0",
+    "stats_tab": "https://www.fotmob.com/en-GB/matches/villarreal-vs-sabah-fk/5wm5ptg0#6106329:tab=stats",
+    "lineup_tab": "https://www.fotmob.com/en-GB/matches/villarreal-vs-sabah-fk/5wm5ptg0#6106329:tab=lineups",
+    "commentary_tab": "https://www.fotmob.com/en-GB/matches/villarreal-vs-sabah-fk/5wm5ptg0#6106329:tab=commentary",
+    "api_match_details": "https://www.fotmob.com/api/data/matchDetails?matchId=6106329"
+  },
+  "note": "visual_links are for browser viewing only; scoring uses the saved JSON file."
+}
