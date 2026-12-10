@@ -1,0 +1,15 @@
+{
+  "match_id": 6106319,
+  "home_team": "Napoli",
+  "away_team": "Club Brugge",
+  "source_url": "https://www.fotmob.com/en-GB/matches/club-brugge-vs-napoli/2qsupc#6106319:tab=stats",
+  "json_path": "competitions/active/uefa-cl-2026-27/rounds/mw06/matches/napoli-club-brugge/intermediates/Napoli_Vs_ClubBrugge.json",
+  "visual_links": {
+    "match_page": "https://www.fotmob.com/en-GB/matches/club-brugge-vs-napoli/2qsupc",
+    "stats_tab": "https://www.fotmob.com/en-GB/matches/club-brugge-vs-napoli/2qsupc#6106319:tab=stats",
+    "lineup_tab": "https://www.fotmob.com/en-GB/matches/club-brugge-vs-napoli/2qsupc#6106319:tab=lineups",
+    "commentary_tab": "https://www.fotmob.com/en-GB/matches/club-brugge-vs-napoli/2qsupc#6106319:tab=commentary",
+    "api_match_details": "https://www.fotmob.com/api/data/matchDetails?matchId=6106319"
+  },
+  "note": "visual_links are for browser viewing only; scoring uses the saved JSON file."
+}

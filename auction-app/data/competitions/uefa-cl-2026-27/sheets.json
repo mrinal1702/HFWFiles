@@ -766,6 +766,38 @@
       "gw": 6,
       "fotmob_match_id": 6106262,
       "file": "Barcelona_ManchesterCity_FinalPoints.csv"
+    },
+    {
+      "slug": "bayern-munchen-slavia-prague",
+      "title": "Bayern München vs Slavia Prague",
+      "subtitle": "UEFA Champions League · Matchweek 6",
+      "gw": 6,
+      "fotmob_match_id": 6106241,
+      "file": "BayernMnchen_SlaviaPrague_FinalPoints.csv"
+    },
+    {
+      "slug": "manchester-united-rb-leipzig",
+      "title": "Manchester United vs RB Leipzig",
+      "subtitle": "UEFA Champions League · Matchweek 6",
+      "gw": 6,
+      "fotmob_match_id": 6106292,
+      "file": "ManchesterUnited_RBLeipzig_FinalPoints.csv"
+    },
+    {
+      "slug": "roma-sporting-cp",
+      "title": "Roma vs Sporting CP",
+      "subtitle": "UEFA Champions League · Matchweek 6",
+      "gw": 6,
+      "fotmob_match_id": 6106275,
+      "file": "Roma_SportingCP_FinalPoints.csv"
+    },
+    {
+      "slug": "napoli-club-brugge",
+      "title": "Napoli vs Club Brugge",
+      "subtitle": "UEFA Champions League · Matchweek 6",
+      "gw": 6,
+      "fotmob_match_id": 6106319,
+      "file": "Napoli_ClubBrugge_FinalPoints.csv"
     }
   ]
 }

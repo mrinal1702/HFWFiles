@@ -1,0 +1,41 @@
+player_name,player_id,team_name,position,stats_score,endowment_score,shootout_score,final_score
+Mario Hermoso,671203,Roma,defender,38.78,10.0,0.0,49
+Leonardo Balerdi,958464,Roma,defender,37.16833333333333,10.0,0.0,47
+Gonçalo Inácio,1165710,Sporting Lisbon,defender,26.35,10.0,0.0,36
+Maxi Araújo,1031656,Sporting Lisbon,midfielder,31.276,5.0,0.0,36
+Ibrahima Ba,1609327,Sporting Lisbon,defender,26.24,10.0,0.0,36
+Evan N'Dicka,787242,Roma,defender,21.72,10.0,0.0,32
+Silas Andersen,1425101,Sporting Lisbon,midfielder,25.296,5.0,0.0,30
+Emanuele Lulli,1800491,Roma,midfielder,24.106,5.0,0.0,29
+Bryan Cristante,299799,Roma,midfielder,23.676666666666677,5.0,0.0,29
+Eduardo Felicíssimo,1648470,Sporting Lisbon,defender,18.335,10.0,0.0,28
+Sergi Altimira,1310480,Sporting Lisbon,midfielder,21.758000000000003,5.0,0.0,27
+Luís Guilherme,1458757,Sporting Lisbon,midfielder,20.132,5.0,0.0,25
+Rodrigo Mora,1525065,Roma,midfielder,18.12,5.0,0.0,23
+Issa Doumbia,1339345,Sporting Lisbon,midfielder,17.285333333333334,5.0,0.0,22
+Luis Suárez,792303,Sporting Lisbon,forward,20.46333333333333,0.0,0.0,20
+Nahuel Molina,726345,Roma,midfielder,15.29866666666667,5.0,0.0,20
+Manu Koné,1016132,Roma,midfielder,14.020666666666669,5.0,0.0,19
+Matías Soulé,1280082,Roma,midfielder,13.444,5.0,0.0,18
+Iván Fresneda,1325998,Sporting Lisbon,midfielder,12.412,5.0,0.0,17
+Paulo Dybala,325916,Roma,midfielder,13.196,2.5,0.0,16
+Gianluca Mancini,588687,Roma,defender,8.566666666666666,5.0,0.0,14
+Geny Catamo,1088753,Sporting Lisbon,forward,13.15,0.0,0.0,13
+Zeno Debast,1232172,Sporting Lisbon,defender,7.17,5.0,0.0,12
+Daniele Ghilardi,1386006,Roma,defender,6.183333333333333,5.0,0.0,11
+Marten de Roon,198559,Roma,midfielder,7.0713333333333335,2.5,0.0,10
+Donyell Malen,660301,Roma,forward,9.52,0.0,0.0,10
+Rodrigo Zalazar,1070776,Sporting Lisbon,forward,8.516666666666666,0.0,0.0,9
+Niccolò Pisilli,1451196,Roma,midfielder,5.003333333333334,2.5,0.0,8
+João Simões,1663855,Sporting Lisbon,midfielder,4.528666666666667,2.5,0.0,7
+Georgios Vagiannidis,1119687,Sporting Lisbon,defender,0.0,0.0,0.0,0
+Eduardo Quaresma,1156380,Sporting Lisbon,defender,0.0,0.0,0.0,0
+Konstantinos Koulierakis,1337884,Roma,defender,0.0,0.0,0.0,0
+Nestory Irankunda,1327214,Sporting Lisbon,midfielder,0.0,0.0,0.0,0
+Pedro Lima,1459257,Sporting Lisbon,midfielder,0.0,0.0,0.0,0
+Santiago Castro,1282008,Roma,forward,0.0,0.0,0.0,0
+Rafael Nel,1525416,Sporting Lisbon,forward,0.0,0.0,0.0,0
+Jesse Derry,1526704,Sporting Lisbon,forward,0.0,0.0,0.0,0
+Flávio Gonçalves,1691190,Sporting Lisbon,forward,0.0,0.0,0.0,0
+Roma Keepers,8686,Roma,goalkeeper,27.98,18.0,0.0,46
+Sporting Lisbon Keepers,9768,Sporting Lisbon,goalkeeper,12.740000000000002,18.0,0.0,31

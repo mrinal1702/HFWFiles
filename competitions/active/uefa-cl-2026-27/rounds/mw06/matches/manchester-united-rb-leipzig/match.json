@@ -1,0 +1,14 @@
+{
+  "competition_slug": "uefa-cl-2026-27",
+  "round_slug": "mw06",
+  "match_slug": "manchester-united-rb-leipzig",
+  "fotmob_match_id": 6106292,
+  "source_url": "https://www.fotmob.com/en-GB/matches/manchester-united-vs-rb-leipzig/86k1lsb#6106292:tab=stats",
+  "home_team": "Manchester United",
+  "away_team": "RB Leipzig",
+  "raw_json_path": "intermediates/ManchesterUnited_Vs_RBLeipzig.json",
+  "final_points_path": "final-points.csv",
+  "validation_status": "validated",
+  "scoring_policy_version": "1.0",
+  "file_hashes": {}
+}

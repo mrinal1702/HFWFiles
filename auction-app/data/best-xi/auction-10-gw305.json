@@ -3,8 +3,8 @@
   "gw_id": 305,
   "managers": [
     {
-      "auction_user_id": "126",
-      "user_name": "Ishaan Shah",
+      "auction_user_id": "124",
+      "user_name": "Conrad Pastore",
       "gw_id": 305,
       "formation": "4-5-1",
       "formation_tuple": [
@@ -12,7 +12,281 @@
         5,
         1
       ],
-      "total_points": 191,
+      "total_points": 292,
+      "goalkeeper": {
+        "player_id": 90010252,
+        "player_name": "Aston Villa Keepers",
+        "score": 18
+      },
+      "outfield": [
+        {
+          "player_id": 1029063,
+          "player_name": "Michael Olise",
+          "role": "M",
+          "score": 62,
+          "flexible": true
+        },
+        {
+          "player_id": 1504343,
+          "player_name": "Aleksey Batrakov",
+          "role": "M",
+          "score": 57,
+          "flexible": false
+        },
+        {
+          "player_id": 1489449,
+          "player_name": "Joaquin Seys",
+          "role": "D",
+          "score": 38,
+          "flexible": false
+        },
+        {
+          "player_id": 643533,
+          "player_name": "Davinson S\u00e1nchez",
+          "role": "D",
+          "score": 31,
+          "flexible": false
+        },
+        {
+          "player_id": 940573,
+          "player_name": "Eric Garc\u00eda",
+          "role": "D",
+          "score": 29,
+          "flexible": false
+        },
+        {
+          "player_id": 258269,
+          "player_name": "Victor Nilsson Lindel\u00f6f",
+          "role": "D",
+          "score": 26,
+          "flexible": false
+        },
+        {
+          "player_id": 1280082,
+          "player_name": "Matias Soul\u00e9",
+          "role": "M",
+          "score": 18,
+          "flexible": false
+        },
+        {
+          "player_id": 1574189,
+          "player_name": "Senny Mayulu",
+          "role": "M",
+          "score": 13,
+          "flexible": false
+        }
+      ],
+      "best_xi_player_ids": [
+        258269,
+        643533,
+        940573,
+        1029063,
+        1280082,
+        1489449,
+        1504343,
+        1574189,
+        90010252
+      ],
+      "empty_outfield_slots": 2,
+      "squad_size": 18,
+      "missing_score_player_ids": [
+        1253890,
+        605224,
+        1340895,
+        1157237,
+        630228,
+        1076647,
+        889535,
+        1183589,
+        517052
+      ]
+    },
+    {
+      "auction_user_id": "128",
+      "user_name": "Nicolas Pastore",
+      "gw_id": 305,
+      "formation": "3-5-2",
+      "formation_tuple": [
+        3,
+        5,
+        2
+      ],
+      "total_points": 255,
+      "goalkeeper": {
+        "player_id": 90008634,
+        "player_name": "Barcelona Keepers",
+        "score": 38
+      },
+      "outfield": [
+        {
+          "player_id": 671865,
+          "player_name": "Santi Comesa\u00f1a",
+          "role": "M",
+          "score": 44,
+          "flexible": false
+        },
+        {
+          "player_id": 843099,
+          "player_name": "Scott McTominay",
+          "role": "M",
+          "score": 37,
+          "flexible": false
+        },
+        {
+          "player_id": 1031656,
+          "player_name": "Maxi Ara\u00fajo",
+          "role": "D",
+          "score": 36,
+          "flexible": true
+        },
+        {
+          "player_id": 1186529,
+          "player_name": "Carlos Forbs",
+          "role": "M",
+          "score": 31,
+          "flexible": true
+        },
+        {
+          "player_id": 950824,
+          "player_name": "Josip Stanisic",
+          "role": "D",
+          "score": 25,
+          "flexible": false
+        },
+        {
+          "player_id": 291399,
+          "player_name": "Abd\u00fclkerim Bardakci",
+          "role": "D",
+          "score": 19,
+          "flexible": false
+        },
+        {
+          "player_id": 1088753,
+          "player_name": "Geny Catamo",
+          "role": "F",
+          "score": 13,
+          "flexible": false
+        },
+        {
+          "player_id": 1523822,
+          "player_name": "Gjivai Zechi\u00ebl",
+          "role": "M",
+          "score": 12,
+          "flexible": false
+        }
+      ],
+      "best_xi_player_ids": [
+        291399,
+        671865,
+        843099,
+        950824,
+        1031656,
+        1088753,
+        1186529,
+        1523822,
+        90008634
+      ],
+      "empty_outfield_slots": 2,
+      "squad_size": 18,
+      "missing_score_player_ids": [
+        1413963,
+        530635,
+        961995,
+        194165,
+        805451,
+        690230,
+        1320176,
+        1125187,
+        939430
+      ]
+    },
+    {
+      "auction_user_id": "132",
+      "user_name": "Vihaan Shah",
+      "gw_id": 305,
+      "formation": "3-5-2",
+      "formation_tuple": [
+        3,
+        5,
+        2
+      ],
+      "total_points": 255,
+      "goalkeeper": {
+        "player_id": 90008456,
+        "player_name": "Manchester City Keepers",
+        "score": 41
+      },
+      "outfield": [
+        {
+          "player_id": 1404415,
+          "player_name": "Ferm\u00edn L\u00f3pez",
+          "role": "M",
+          "score": 52,
+          "flexible": false
+        },
+        {
+          "player_id": 671203,
+          "player_name": "Mario Hermoso",
+          "role": "D",
+          "score": 49,
+          "flexible": false
+        },
+        {
+          "player_id": 1473580,
+          "player_name": "Aleksandar Pavlovic",
+          "role": "M",
+          "score": 49,
+          "flexible": false
+        },
+        {
+          "player_id": 696679,
+          "player_name": "Raphinha",
+          "role": "F",
+          "score": 44,
+          "flexible": false
+        },
+        {
+          "player_id": 792303,
+          "player_name": "Luis Su\u00e1rez",
+          "role": "F",
+          "score": 20,
+          "flexible": false
+        }
+      ],
+      "best_xi_player_ids": [
+        671203,
+        696679,
+        792303,
+        1404415,
+        1473580,
+        90008456
+      ],
+      "empty_outfield_slots": 5,
+      "squad_size": 17,
+      "missing_score_player_ids": [
+        795179,
+        1252070,
+        760712,
+        1735453,
+        1180288,
+        848844,
+        921253,
+        304733,
+        966018,
+        602563
+      ]
+    },
+    {
+      "auction_user_id": "126",
+      "user_name": "Ishaan Shah",
+      "gw_id": 305,
+      "formation": "4-4-2",
+      "formation_tuple": [
+        4,
+        4,
+        2
+      ],
+      "total_points": 254,
       "goalkeeper": {
         "player_id": 90009906,
         "player_name": "Atletico Madrid Keepers",
@@ -38,6 +312,20 @@
           "player_name": "Dani Olmo",
           "role": "M",
           "score": 33,
+          "flexible": false
+        },
+        {
+          "player_id": 1737700,
+          "player_name": "Lennart Karl",
+          "role": "F",
+          "score": 33,
+          "flexible": false
+        },
+        {
+          "player_id": 422685,
+          "player_name": "Bruno Fernandes",
+          "role": "M",
+          "score": 30,
           "flexible": false
         },
         {
@@ -70,6 +358,7 @@
         }
       ],
       "best_xi_player_ids": [
+        422685,
         614834,
         770881,
         792645,
@@ -77,9 +366,10 @@
         1026135,
         1070712,
         1351133,
+        1737700,
         90009906
       ],
-      "empty_outfield_slots": 3,
+      "empty_outfield_slots": 1,
       "squad_size": 18,
       "missing_score_player_ids": [
         1109171,
@@ -87,12 +377,214 @@
         1597668,
         1071186,
         846033,
-        422685,
         541820,
         1195281,
         90009906,
-        163670,
-        1737700
+        163670
+      ]
+    },
+    {
+      "auction_user_id": "125",
+      "user_name": "Dhruv Dave",
+      "gw_id": 305,
+      "formation": "3-5-2",
+      "formation_tuple": [
+        3,
+        5,
+        2
+      ],
+      "total_points": 248,
+      "goalkeeper": {
+        "player_id": 90008603,
+        "player_name": "Real Betis Keepers",
+        "score": 0
+      },
+      "outfield": [
+        {
+          "player_id": 460632,
+          "player_name": "Joshua Kimmich",
+          "role": "M",
+          "score": 58,
+          "flexible": false
+        },
+        {
+          "player_id": 1520063,
+          "player_name": "Johan Manzambi",
+          "role": "M",
+          "score": 40,
+          "flexible": false
+        },
+        {
+          "player_id": 1253852,
+          "player_name": "Castello Lukeba",
+          "role": "D",
+          "score": 30,
+          "flexible": false
+        },
+        {
+          "player_id": 299799,
+          "player_name": "Bryan Cristante",
+          "role": "M",
+          "score": 29,
+          "flexible": false
+        },
+        {
+          "player_id": 705450,
+          "player_name": "Jules Kound\u00e9",
+          "role": "D",
+          "score": 28,
+          "flexible": false
+        },
+        {
+          "player_id": 942368,
+          "player_name": "J\u00e9r\u00e9my Doku",
+          "role": "F",
+          "score": 18,
+          "flexible": true
+        },
+        {
+          "player_id": 325916,
+          "player_name": "Paulo Dybala",
+          "role": "M",
+          "score": 16,
+          "flexible": false
+        },
+        {
+          "player_id": 1395447,
+          "player_name": "Nathaniel Brown",
+          "role": "D",
+          "score": 15,
+          "flexible": false
+        },
+        {
+          "player_id": 923312,
+          "player_name": "Bryan Mbeumo",
+          "role": "M",
+          "score": 14,
+          "flexible": false
+        }
+      ],
+      "best_xi_player_ids": [
+        299799,
+        325916,
+        460632,
+        705450,
+        923312,
+        942368,
+        1253852,
+        1395447,
+        1520063,
+        90008603
+      ],
+      "empty_outfield_slots": 1,
+      "squad_size": 18,
+      "missing_score_player_ids": [
+        559065,
+        1297165,
+        1352713,
+        690107,
+        90008603,
+        928454,
+        955406,
+        950199
+      ]
+    },
+    {
+      "auction_user_id": "129",
+      "user_name": "Sujay Choksey",
+      "gw_id": 305,
+      "formation": "3-5-2",
+      "formation_tuple": [
+        3,
+        5,
+        2
+      ],
+      "total_points": 239,
+      "goalkeeper": {
+        "player_id": 90009825,
+        "player_name": "Arsenal Keepers",
+        "score": 0
+      },
+      "outfield": [
+        {
+          "player_id": 844544,
+          "player_name": "Pape Gueye",
+          "role": "M",
+          "score": 57,
+          "flexible": false
+        },
+        {
+          "player_id": 806669,
+          "player_name": "David Raum",
+          "role": "D",
+          "score": 45,
+          "flexible": false
+        },
+        {
+          "player_id": 592909,
+          "player_name": "Lucas Torreira",
+          "role": "M",
+          "score": 42,
+          "flexible": false
+        },
+        {
+          "player_id": 737066,
+          "player_name": "Erling Haaland",
+          "role": "F",
+          "score": 37,
+          "flexible": false
+        },
+        {
+          "player_id": 445873,
+          "player_name": "Brandon Mechele",
+          "role": "D",
+          "score": 22,
+          "flexible": false
+        },
+        {
+          "player_id": 1016132,
+          "player_name": "Manu Kon\u00e9",
+          "role": "M",
+          "score": 19,
+          "flexible": false
+        },
+        {
+          "player_id": 658554,
+          "player_name": "Dayot Upamecano",
+          "role": "D",
+          "score": 11,
+          "flexible": false
+        },
+        {
+          "player_id": 837064,
+          "player_name": "Hugo Vetlesen",
+          "role": "M",
+          "score": 6,
+          "flexible": false
+        }
+      ],
+      "best_xi_player_ids": [
+        445873,
+        592909,
+        658554,
+        737066,
+        806669,
+        837064,
+        844544,
+        1016132,
+        90009825
+      ],
+      "empty_outfield_slots": 2,
+      "squad_size": 17,
+      "missing_score_player_ids": [
+        90009825,
+        1002058,
+        465960,
+        873270,
+        1343750,
+        1337282,
+        1259576,
+        1209399
       ]
     },
     {
@@ -105,7 +597,7 @@
         5,
         2
       ],
-      "total_points": 178,
+      "total_points": 230,
       "goalkeeper": {
         "player_id": 90008633,
         "player_name": "Real Madrid Keepers",
@@ -134,25 +626,40 @@
           "flexible": false
         },
         {
+          "player_id": 1199272,
+          "player_name": "Rasmus H\u00f8jlund",
+          "role": "F",
+          "score": 38,
+          "flexible": false
+        },
+        {
           "player_id": 959594,
           "player_name": "Karim Adeyemi",
           "role": "M",
           "score": 26,
           "flexible": false
+        },
+        {
+          "player_id": 588687,
+          "player_name": "Gianluca Mancini",
+          "role": "D",
+          "score": 14,
+          "flexible": false
         }
       ],
       "best_xi_player_ids": [
         575735,
+        588687,
         959594,
         1061249,
         1137670,
+        1199272,
         90008633
       ],
-      "empty_outfield_slots": 6,
+      "empty_outfield_slots": 4,
       "squad_size": 18,
       "missing_score_player_ids": [
         1021834,
-        588687,
         500520,
         534670,
         90008633,
@@ -160,15 +667,14 @@
         873289,
         1047667,
         661519,
-        1199272,
         281012,
         309328,
         1232205
       ]
     },
     {
-      "auction_user_id": "124",
-      "user_name": "Conrad Pastore",
+      "auction_user_id": "120",
+      "user_name": "Advait Trivedi",
       "gw_id": 305,
       "formation": "3-5-2",
       "formation_tuple": [
@@ -176,72 +682,164 @@
         5,
         2
       ],
-      "total_points": 174,
+      "total_points": 194,
       "goalkeeper": {
-        "player_id": 90010252,
-        "player_name": "Aston Villa Keepers",
-        "score": 18
+        "player_id": 90009847,
+        "player_name": "Paris Saint-Germain Keepers",
+        "score": 39
       },
       "outfield": [
         {
-          "player_id": 1504343,
-          "player_name": "Aleksey Batrakov",
+          "player_id": 1372921,
+          "player_name": "Andrey Santos",
           "role": "M",
-          "score": 57,
+          "score": 37,
           "flexible": false
         },
         {
-          "player_id": 643533,
-          "player_name": "Davinson S\u00e1nchez",
+          "player_id": 1158945,
+          "player_name": "Nuno Mendes",
           "role": "D",
-          "score": 31,
-          "flexible": false
+          "score": 27,
+          "flexible": true
         },
         {
-          "player_id": 940573,
-          "player_name": "Eric Garc\u00eda",
-          "role": "D",
-          "score": 29,
-          "flexible": false
-        },
-        {
-          "player_id": 258269,
-          "player_name": "Victor Nilsson Lindel\u00f6f",
-          "role": "D",
+          "player_id": 1197347,
+          "player_name": "Nicolas Jackson",
+          "role": "F",
           "score": 26,
           "flexible": false
         },
         {
-          "player_id": 1574189,
-          "player_name": "Senny Mayulu",
+          "player_id": 906937,
+          "player_name": "Anthony Gordon",
           "role": "M",
-          "score": 13,
+          "score": 21,
+          "flexible": true
+        },
+        {
+          "player_id": 414906,
+          "player_name": "Giovanni Di Lorenzo",
+          "role": "D",
+          "score": 19,
+          "flexible": false
+        },
+        {
+          "player_id": 1089691,
+          "player_name": "Elliot Anderson",
+          "role": "M",
+          "score": 15,
+          "flexible": false
+        },
+        {
+          "player_id": 1305618,
+          "player_name": "Maghnes Akliouche",
+          "role": "M",
+          "score": 10,
+          "flexible": true
+        }
+      ],
+      "best_xi_player_ids": [
+        414906,
+        906937,
+        1089691,
+        1158945,
+        1197347,
+        1305618,
+        1372921,
+        90009847
+      ],
+      "empty_outfield_slots": 3,
+      "squad_size": 18,
+      "missing_score_player_ids": [
+        355356,
+        488139,
+        774947,
+        818975,
+        942381,
+        1479742,
+        1292810,
+        521318,
+        1152455,
+        967622
+      ]
+    },
+    {
+      "auction_user_id": "121",
+      "user_name": "Antonio Lopez Cerrato",
+      "gw_id": 305,
+      "formation": "3-5-2",
+      "formation_tuple": [
+        3,
+        5,
+        2
+      ],
+      "total_points": 183,
+      "goalkeeper": {
+        "player_id": 90008342,
+        "player_name": "Club Brugge Keepers",
+        "score": 32
+      },
+      "outfield": [
+        {
+          "player_id": 279191,
+          "player_name": "Zlatko Tripic",
+          "role": "F",
+          "score": 53,
+          "flexible": false
+        },
+        {
+          "player_id": 1430151,
+          "player_name": "Brajan Gruda",
+          "role": "M",
+          "score": 53,
+          "flexible": true
+        },
+        {
+          "player_id": 1310480,
+          "player_name": "Sergi Altimira",
+          "role": "M",
+          "score": 27,
+          "flexible": false
+        },
+        {
+          "player_id": 660301,
+          "player_name": "Donyell Malen",
+          "role": "F",
+          "score": 10,
+          "flexible": false
+        },
+        {
+          "player_id": 544693,
+          "player_name": "Amir Rrahmani",
+          "role": "D",
+          "score": 8,
           "flexible": false
         }
       ],
       "best_xi_player_ids": [
-        258269,
-        643533,
-        940573,
-        1504343,
-        1574189,
-        90010252
+        279191,
+        544693,
+        660301,
+        1310480,
+        1430151,
+        90008342
       ],
       "empty_outfield_slots": 5,
       "squad_size": 18,
       "missing_score_player_ids": [
-        1253890,
-        1029063,
-        605224,
-        1489449,
-        1340895,
-        1157237,
-        630228,
-        1076647,
-        1280082,
-        889535,
-        1183589,
-        517052
+        254308,
+        950473,
+        741397,
+        792429,
+        1467236,
+        683450,
+        1576876,
+        638090,
+        614384,
+        1186553,
+        1314657,
+        892816
       ]
     },
     {
@@ -254,7 +852,7 @@
         5,
         2
       ],
-      "total_points": 140,
+      "total_points": 164,
       "goalkeeper": {
         "player_id": 90009773,
         "player_name": "FC Porto Keepers",
@@ -290,6 +888,13 @@
           "flexible": false
         },
         {
+          "player_id": 860914,
+          "player_name": "Luis D\u00edaz",
+          "role": "M",
+          "score": 24,
+          "flexible": true
+        },
+        {
           "player_id": 823121,
           "player_name": "Tymoteusz Puchacz",
           "role": "D",
@@ -301,20 +906,19 @@
         356406,
         675088,
         823121,
+        860914,
         1532137,
         1561552,
         90009773
       ],
-      "empty_outfield_slots": 5,
+      "empty_outfield_slots": 4,
       "squad_size": 18,
       "missing_score_player_ids": [
         90009773,
-        1156380,
         621562,
         1287373,
         844415,
         743533,
-        860914,
         191315,
         974753,
         1434889,
@@ -324,8 +928,8 @@
       ]
     },
     {
-      "auction_user_id": "120",
-      "user_name": "Advait Trivedi",
+      "auction_user_id": "122",
+      "user_name": "Arnav Gupta",
       "gw_id": 305,
       "formation": "3-5-2",
       "formation_tuple": [
@@ -333,132 +937,159 @@
         5,
         2
       ],
-      "total_points": 138,
+      "total_points": 151,
       "goalkeeper": {
-        "player_id": 90009847,
-        "player_name": "Paris Saint-Germain Keepers",
-        "score": 39
+        "player_id": 90008636,
+        "player_name": "Inter Keepers",
+        "score": 0
       },
       "outfield": [
         {
-          "player_id": 1158945,
-          "player_name": "Nuno Mendes",
-          "role": "D",
-          "score": 27,
-          "flexible": true
+          "player_id": 1334552,
+          "player_name": "Nicol\u00f2 Tresoldi",
+          "role": "F",
+          "score": 38,
+          "flexible": false
         },
         {
-          "player_id": 1197347,
-          "player_name": "Nicolas Jackson",
+          "player_id": 169200,
+          "player_name": "Kevin De Bruyne",
+          "role": "M",
+          "score": 37,
+          "flexible": false
+        },
+        {
+          "player_id": 816325,
+          "player_name": "Boubacar Kamara",
+          "role": "M",
+          "score": 29,
+          "flexible": false
+        },
+        {
+          "player_id": 1342757,
+          "player_name": "Jo\u00e3o Neves",
+          "role": "M",
+          "score": 25,
+          "flexible": false
+        },
+        {
+          "player_id": 955529,
+          "player_name": "Matheus Nunes",
+          "role": "D",
+          "score": 12,
+          "flexible": false
+        },
+        {
+          "player_id": 751202,
+          "player_name": "Alphonso Davies",
+          "role": "D",
+          "score": 10,
+          "flexible": false
+        }
+      ],
+      "best_xi_player_ids": [
+        169200,
+        751202,
+        816325,
+        955529,
+        1334552,
+        1342757,
+        90008636
+      ],
+      "empty_outfield_slots": 4,
+      "squad_size": 17,
+      "missing_score_player_ids": [
+        540929,
+        1215064,
+        710159,
+        1105912,
+        659272,
+        90008636,
+        806552,
+        1338192,
+        1084981,
+        1406436,
+        1436258
+      ]
+    },
+    {
+      "auction_user_id": "133",
+      "user_name": "Zahaan Bafna",
+      "gw_id": 305,
+      "formation": "3-5-2",
+      "formation_tuple": [
+        3,
+        5,
+        2
+      ],
+      "total_points": 142,
+      "goalkeeper": {
+        "player_id": 90009768,
+        "player_name": "Sporting CP Keepers",
+        "score": 31
+      },
+      "outfield": [
+        {
+          "player_id": 1165710,
+          "player_name": "Gon\u00e7alo In\u00e1cio",
+          "role": "D",
+          "score": 36,
+          "flexible": false
+        },
+        {
+          "player_id": 692984,
+          "player_name": "Ousmane Demb\u00e9l\u00e9",
           "role": "F",
+          "score": 27,
+          "flexible": false
+        },
+        {
+          "player_id": 844425,
+          "player_name": "Marc Gu\u00e9hi",
+          "role": "D",
           "score": 26,
           "flexible": false
         },
         {
-          "player_id": 906937,
-          "player_name": "Anthony Gordon",
+          "player_id": 1174726,
+          "player_name": "Rocco Reitz",
           "role": "M",
-          "score": 21,
-          "flexible": true
-        },
-        {
-          "player_id": 1089691,
-          "player_name": "Elliot Anderson",
-          "role": "M",
-          "score": 15,
+          "score": 12,
           "flexible": false
         },
         {
-          "player_id": 1305618,
-          "player_name": "Maghnes Akliouche",
+          "player_id": 1104053,
+          "player_name": "Rayan Cherki",
           "role": "M",
           "score": 10,
-          "flexible": true
+          "flexible": false
         }
       ],
       "best_xi_player_ids": [
-        906937,
-        1089691,
-        1158945,
-        1197347,
-        1305618,
-        90009847
+        692984,
+        844425,
+        1104053,
+        1165710,
+        1174726,
+        90009768
       ],
       "empty_outfield_slots": 5,
-      "squad_size": 18,
+      "squad_size": 16,
       "missing_score_player_ids": [
-        355356,
-        488139,
-        414906,
-        774947,
-        818975,
-        942381,
-        1479742,
-        1292810,
-        521318,
-        1152455,
-        967622,
-        1372921
+        914458,
+        1339208,
+        847983,
+        1173678,
+        942372,
+        195305,
+        1116734,
+        840241,
+        940829
       ]
     },
     {
-      "auction_user_id": "132",
-      "user_name": "Vihaan Shah",
-      "gw_id": 305,
-      "formation": "3-5-2",
-      "formation_tuple": [
-        3,
-        5,
-        2
-      ],
-      "total_points": 137,
-      "goalkeeper": {
-        "player_id": 90008456,
-        "player_name": "Manchester City Keepers",
-        "score": 41
-      },
-      "outfield": [
-        {
-          "player_id": 1404415,
-          "player_name": "Ferm\u00edn L\u00f3pez",
-          "role": "M",
-          "score": 52,
-          "flexible": false
-        },
-        {
-          "player_id": 696679,
-          "player_name": "Raphinha",
-          "role": "F",
-          "score": 44,
-          "flexible": false
-        }
-      ],
-      "best_xi_player_ids": [
-        696679,
-        1404415,
-        90008456
-      ],
-      "empty_outfield_slots": 8,
-      "squad_size": 17,
-      "missing_score_player_ids": [
-        792303,
-        795179,
-        1252070,
-        760712,
-        1735453,
-        1473580,
-        1180288,
-        671203,
-        848844,
-        921253,
-        304733,
-        966018,
-        602563
-      ]
-    },
-    {
-      "auction_user_id": "129",
-      "user_name": "Sujay Choksey",
+      "auction_user_id": "119",
+      "user_name": "Abhishek Khanna",
       "gw_id": 305,
       "formation": "3-5-2",
       "formation_tuple": [
@@ -468,61 +1099,82 @@
       ],
       "total_points": 136,
       "goalkeeper": {
-        "player_id": 90009825,
-        "player_name": "Arsenal Keepers",
+        "player_id": 90009789,
+        "player_name": "Borussia Dortmund Keepers",
         "score": 0
       },
       "outfield": [
         {
-          "player_id": 844544,
-          "player_name": "Pape Gueye",
+          "player_id": 574844,
+          "player_name": "Razvan Marin",
           "role": "M",
-          "score": 57,
+          "score": 30,
           "flexible": false
         },
         {
-          "player_id": 592909,
-          "player_name": "Lucas Torreira",
-          "role": "M",
-          "score": 42,
+          "player_id": 1598982,
+          "player_name": "Gerard Mart\u00edn",
+          "role": "D",
+          "score": 29,
           "flexible": false
         },
         {
-          "player_id": 737066,
-          "player_name": "Erling Haaland",
+          "player_id": 1458757,
+          "player_name": "Lu\u00eds Guilherme",
+          "role": "M",
+          "score": 25,
+          "flexible": true
+        },
+        {
+          "player_id": 863098,
+          "player_name": "Matheus Cunha",
           "role": "F",
-          "score": 37,
+          "score": 22,
+          "flexible": false
+        },
+        {
+          "player_id": 1206287,
+          "player_name": "Freddie Potts",
+          "role": "M",
+          "score": 21,
+          "flexible": false
+        },
+        {
+          "player_id": 751550,
+          "player_name": "Diogo Dalot",
+          "role": "D",
+          "score": 9,
           "flexible": false
         }
       ],
       "best_xi_player_ids": [
-        592909,
-        737066,
-        844544,
-        90009825
+        574844,
+        751550,
+        863098,
+        1206287,
+        1458757,
+        1598982,
+        90009789
       ],
-      "empty_outfield_slots": 7,
-      "squad_size": 17,
+      "empty_outfield_slots": 4,
+      "squad_size": 18,
       "missing_score_player_ids": [
-        1016132,
-        445873,
-        90009825,
-        1002058,
-        658554,
-        465960,
-        873270,
-        1313884,
-        1343750,
-        1337282,
-        837064,
-        1259576,
-        806669,
-        1209399
+        1092015,
+        654096,
+        90009789,
+        966019,
+        664970,
+        1367619,
+        831489,
+        1473534,
+        690516,
+        625175,
+        450011
       ]
     },
     {
-      "auction_user_id": "128",
-      "user_name": "Nicolas Pastore",
+      "auction_user_id": "123",
+      "user_name": "Callum Harold",
       "gw_id": 305,
       "formation": "3-5-2",
       "formation_tuple": [
@@ -530,58 +1182,72 @@
         5,
         2
       ],
-      "total_points": 113,
+      "total_points": 116,
       "goalkeeper": {
-        "player_id": 90008634,
-        "player_name": "Barcelona Keepers",
-        "score": 38
+        "player_id": 90009823,
+        "player_name": "Bayern Munich Keepers",
+        "score": 0
       },
       "outfield": [
         {
-          "player_id": 671865,
-          "player_name": "Santi Comesa\u00f1a",
+          "player_id": 845991,
+          "player_name": "Yunus Akg\u00fcn",
           "role": "M",
           "score": 44,
           "flexible": false
         },
         {
-          "player_id": 291399,
-          "player_name": "Abd\u00fclkerim Bardakci",
+          "player_id": 255610,
+          "player_name": "Harry Maguire",
           "role": "D",
-          "score": 19,
+          "score": 24,
           "flexible": false
         },
         {
-          "player_id": 1523822,
-          "player_name": "Gjivai Zechi\u00ebl",
+          "player_id": 1248482,
+          "player_name": "Antonio Nusa",
           "role": "M",
-          "score": 12,
+          "score": 21,
+          "flexible": true
+        },
+        {
+          "player_id": 203666,
+          "player_name": "Hans Vanaken",
+          "role": "M",
+          "score": 20,
+          "flexible": false
+        },
+        {
+          "player_id": 1137705,
+          "player_name": "Enzo Fern\u00e1ndez",
+          "role": "M",
+          "score": 7,
           "flexible": false
         }
       ],
       "best_xi_player_ids": [
-        291399,
-        671865,
-        1523822,
-        90008634
+        203666,
+        255610,
+        845991,
+        1137705,
+        1248482,
+        90009823
       ],
-      "empty_outfield_slots": 7,
+      "empty_outfield_slots": 5,
       "squad_size": 18,
       "missing_score_player_ids": [
-        1413963,
-        1031656,
-        530635,
-        843099,
-        961995,
-        194165,
-        805451,
-        690230,
-        1320176,
-        1186529,
-        1088753,
-        1125187,
-        939430,
-        950824
+        1209228,
+        448540,
+        593118,
+        820140,
+        1077894,
+        638622,
+        789066,
+        727897,
+        850356,
+        1347574,
+        1044470,
+        1359970
       ]
     },
     {
@@ -654,368 +1320,11 @@
         426726,
         701154
       ]
-    },
-    {
-      "auction_user_id": "125",
-      "user_name": "Dhruv Dave",
-      "gw_id": 305,
-      "formation": "3-5-2",
-      "formation_tuple": [
-        3,
-        5,
-        2
-      ],
-      "total_points": 86,
-      "goalkeeper": {
-        "player_id": 90008603,
-        "player_name": "Real Betis Keepers",
-        "score": 0
-      },
-      "outfield": [
-        {
-          "player_id": 1520063,
-          "player_name": "Johan Manzambi",
-          "role": "M",
-          "score": 40,
-          "flexible": false
-        },
-        {
-          "player_id": 705450,
-          "player_name": "Jules Kound\u00e9",
-          "role": "D",
-          "score": 28,
-          "flexible": false
-        },
-        {
-          "player_id": 942368,
-          "player_name": "J\u00e9r\u00e9my Doku",
-          "role": "M",
-          "score": 18,
-          "flexible": true
-        }
-      ],
-      "best_xi_player_ids": [
-        705450,
-        942368,
-        1520063,
-        90008603
-      ],
-      "empty_outfield_slots": 7,
-      "squad_size": 18,
-      "missing_score_player_ids": [
-        299799,
-        559065,
-        460632,
-        1395447,
-        1297165,
-        923312,
-        1352713,
-        690107,
-        1253852,
-        325916,
-        90008603,
-        928454,
-        955406,
-        950199
-      ]
-    },
-    {
-      "auction_user_id": "122",
-      "user_name": "Arnav Gupta",
-      "gw_id": 305,
-      "formation": "3-5-2",
-      "formation_tuple": [
-        3,
-        5,
-        2
-      ],
-      "total_points": 66,
-      "goalkeeper": {
-        "player_id": 90008636,
-        "player_name": "Inter Keepers",
-        "score": 0
-      },
-      "outfield": [
-        {
-          "player_id": 816325,
-          "player_name": "Boubacar Kamara",
-          "role": "M",
-          "score": 29,
-          "flexible": false
-        },
-        {
-          "player_id": 1342757,
-          "player_name": "Jo\u00e3o Neves",
-          "role": "M",
-          "score": 25,
-          "flexible": false
-        },
-        {
-          "player_id": 955529,
-          "player_name": "Matheus Nunes",
-          "role": "D",
-          "score": 12,
-          "flexible": false
-        }
-      ],
-      "best_xi_player_ids": [
-        816325,
-        955529,
-        1342757,
-        90008636
-      ],
-      "empty_outfield_slots": 7,
-      "squad_size": 17,
-      "missing_score_player_ids": [
-        540929,
-        1215064,
-        710159,
-        1105912,
-        659272,
-        751202,
-        90008636,
-        1334552,
-        806552,
-        1338192,
-        169200,
-        1084981,
-        1406436,
-        1436258
-      ]
-    },
-    {
-      "auction_user_id": "133",
-      "user_name": "Zahaan Bafna",
-      "gw_id": 305,
-      "formation": "3-5-2",
-      "formation_tuple": [
-        3,
-        5,
-        2
-      ],
-      "total_points": 63,
-      "goalkeeper": {
-        "player_id": 90009768,
-        "player_name": "Sporting CP Keepers",
-        "score": 0
-      },
-      "outfield": [
-        {
-          "player_id": 692984,
-          "player_name": "Ousmane Demb\u00e9l\u00e9",
-          "role": "F",
-          "score": 27,
-          "flexible": false
-        },
-        {
-          "player_id": 844425,
-          "player_name": "Marc Gu\u00e9hi",
-          "role": "D",
-          "score": 26,
-          "flexible": false
-        },
-        {
-          "player_id": 1104053,
-          "player_name": "Rayan Cherki",
-          "role": "M",
-          "score": 10,
-          "flexible": false
-        }
-      ],
-      "best_xi_player_ids": [
-        692984,
-        844425,
-        1104053,
-        90009768
-      ],
-      "empty_outfield_slots": 7,
-      "squad_size": 16,
-      "missing_score_player_ids": [
-        1174726,
-        1165710,
-        914458,
-        469700,
-        1339208,
-        847983,
-        1173678,
-        942372,
-        195305,
-        1116734,
-        840241,
-        90009768,
-        940829
-      ]
-    },
-    {
-      "auction_user_id": "119",
-      "user_name": "Abhishek Khanna",
-      "gw_id": 305,
-      "formation": "3-5-2",
-      "formation_tuple": [
-        3,
-        5,
-        2
-      ],
-      "total_points": 59,
-      "goalkeeper": {
-        "player_id": 90009789,
-        "player_name": "Borussia Dortmund Keepers",
-        "score": 0
-      },
-      "outfield": [
-        {
-          "player_id": 574844,
-          "player_name": "Razvan Marin",
-          "role": "M",
-          "score": 30,
-          "flexible": false
-        },
-        {
-          "player_id": 1598982,
-          "player_name": "Gerard Mart\u00edn",
-          "role": "D",
-          "score": 29,
-          "flexible": false
-        }
-      ],
-      "best_xi_player_ids": [
-        574844,
-        1598982,
-        90009789
-      ],
-      "empty_outfield_slots": 8,
-      "squad_size": 18,
-      "missing_score_player_ids": [
-        1092015,
-        654096,
-        90009789,
-        966019,
-        664970,
-        1367619,
-        751550,
-        863098,
-        831489,
-        1473534,
-        690516,
-        1206287,
-        625175,
-        450011,
-        1458757
-      ]
-    },
-    {
-      "auction_user_id": "121",
-      "user_name": "Antonio Lopez Cerrato",
-      "gw_id": 305,
-      "formation": "3-5-2",
-      "formation_tuple": [
-        3,
-        5,
-        2
-      ],
-      "total_points": 53,
-      "goalkeeper": {
-        "player_id": 90008342,
-        "player_name": "Club Brugge Keepers",
-        "score": 0
-      },
-      "outfield": [
-        {
-          "player_id": 279191,
-          "player_name": "Zlatko Tripic",
-          "role": "F",
-          "score": 53,
-          "flexible": false
-        }
-      ],
-      "best_xi_player_ids": [
-        279191,
-        90008342
-      ],
-      "empty_outfield_slots": 9,
-      "squad_size": 18,
-      "missing_score_player_ids": [
-        544693,
-        1430151,
-        254308,
-        660301,
-        950473,
-        741397,
-        792429,
-        1467236,
-        1310480,
-        90008342,
-        683450,
-        1576876,
-        638090,
-        614384,
-        1186553,
-        1314657,
-        892816
-      ]
-    },
-    {
-      "auction_user_id": "123",
-      "user_name": "Callum Harold",
-      "gw_id": 305,
-      "formation": "3-5-2",
-      "formation_tuple": [
-        3,
-        5,
-        2
-      ],
-      "total_points": 51,
-      "goalkeeper": {
-        "player_id": 90009823,
-        "player_name": "Bayern Munich Keepers",
-        "score": 0
-      },
-      "outfield": [
-        {
-          "player_id": 845991,
-          "player_name": "Yunus Akg\u00fcn",
-          "role": "M",
-          "score": 44,
-          "flexible": false
-        },
-        {
-          "player_id": 1137705,
-          "player_name": "Enzo Fern\u00e1ndez",
-          "role": "M",
-          "score": 7,
-          "flexible": false
-        }
-      ],
-      "best_xi_player_ids": [
-        845991,
-        1137705,
-        90009823
-      ],
-      "empty_outfield_slots": 8,
-      "squad_size": 18,
-      "missing_score_player_ids": [
-        1248482,
-        1209228,
-        448540,
-        593118,
-        820140,
-        1077894,
-        90009823,
-        255610,
-        638622,
-        789066,
-        727897,
-        850356,
-        203666,
-        1347574,
-        1044470,
-        1359970
-      ]
     }
   ],
   "meta": {
     "squad_rows": 265,
-    "match_json_files": 5,
-    "players_with_scores": 61
+    "match_json_files": 9,
+    "players_with_scores": 112
   }
 }

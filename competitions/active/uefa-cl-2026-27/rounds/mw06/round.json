@@ -53,6 +53,34 @@
       "home_team": "Barcelona",
       "away_team": "Manchester City",
       "status": "scored"
+    },
+    {
+      "match_slug": "bayern-munchen-slavia-prague",
+      "fotmob_match_id": 6106241,
+      "home_team": "Bayern München",
+      "away_team": "Slavia Prague",
+      "status": "scored"
+    },
+    {
+      "match_slug": "manchester-united-rb-leipzig",
+      "fotmob_match_id": 6106292,
+      "home_team": "Manchester United",
+      "away_team": "RB Leipzig",
+      "status": "scored"
+    },
+    {
+      "match_slug": "roma-sporting-cp",
+      "fotmob_match_id": 6106275,
+      "home_team": "Roma",
+      "away_team": "Sporting CP",
+      "status": "scored"
+    },
+    {
+      "match_slug": "napoli-club-brugge",
+      "fotmob_match_id": 6106319,
+      "home_team": "Napoli",
+      "away_team": "Club Brugge",
+      "status": "scored"
     }
   ],
   "squad_lock_state": "locked",

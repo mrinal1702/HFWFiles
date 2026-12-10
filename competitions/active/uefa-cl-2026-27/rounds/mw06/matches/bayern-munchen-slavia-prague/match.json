@@ -1,0 +1,14 @@
+{
+  "competition_slug": "uefa-cl-2026-27",
+  "round_slug": "mw06",
+  "match_slug": "bayern-munchen-slavia-prague",
+  "fotmob_match_id": 6106241,
+  "source_url": "https://www.fotmob.com/en-GB/matches/slavia-prague-vs-bayern-munchen/2kbsdy#6106241:tab=stats",
+  "home_team": "Bayern München",
+  "away_team": "Slavia Prague",
+  "raw_json_path": "intermediates/BayernMnchen_Vs_SlaviaPrague.json",
+  "final_points_path": "final-points.csv",
+  "validation_status": "validated",
+  "scoring_policy_version": "1.0",
+  "file_hashes": {}
+}

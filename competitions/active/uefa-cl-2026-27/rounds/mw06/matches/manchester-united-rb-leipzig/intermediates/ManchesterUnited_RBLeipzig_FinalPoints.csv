@@ -1,0 +1,42 @@
+player_name,player_id,team_name,position,stats_score,endowment_score,shootout_score,final_score
+Mason Mount,750032,Manchester United,midfielder,54.414,5.0,0.0,59
+Brajan Gruda,1430151,RB Leipzig,midfielder,48.142,5.0,0.0,53
+Noussair Mazraoui,775539,Manchester United,defender,41.38999999999999,5.0,0.0,46
+David Raum,806669,RB Leipzig,defender,39.705,5.0,0.0,45
+Ridle Baku,883087,RB Leipzig,defender,38.46999999999999,5.0,0.0,43
+Andrey Santos,1372921,Manchester United,midfielder,32.28999999999999,5.0,0.0,37
+Rômulo,1314412,RB Leipzig,forward,33.56333333333333,3.0,0.0,37
+Matthijs de Ligt,769895,Manchester United,defender,28.175,5.0,0.0,33
+Neil El Aynaoui,1274060,RB Leipzig,midfielder,27.882,5.0,0.0,33
+Luke Shaw,362694,Manchester United,defender,21.981666666666666,10.0,0.0,32
+Bruno Fernandes,422685,Manchester United,midfielder,25.46,5.0,0.0,30
+Castello Lukeba,1253852,RB Leipzig,defender,24.915,5.0,0.0,30
+Ezechiel Banzuzi,1310001,RB Leipzig,midfielder,21.194,5.0,0.0,26
+Christoph Baumgartner,747718,RB Leipzig,midfielder,19.618,5.0,0.0,25
+Harry Maguire,255610,Manchester United,defender,19.235,5.0,0.0,24
+Willi Orbán,278856,RB Leipzig,defender,18.93,5.0,0.0,24
+Ayden Heaven,1559639,Manchester United,defender,17.715000000000003,5.0,0.0,23
+Joshua Zirkzee,950830,Manchester United,midfielder,15.608666666666664,7.0,0.0,23
+Matheus Cunha,863098,Manchester United,forward,19.39,3.0,0.0,22
+Antonio Nusa,1248482,RB Leipzig,midfielder,16.130000000000003,5.0,0.0,21
+Christopher Nkunku,704523,RB Leipzig,forward,17.34,0.0,0.0,17
+Bryan Mbeumo,923312,Manchester United,midfielder,8.75,5.0,0.0,14
+Benjamin Henrichs,681383,RB Leipzig,defender,7.225,5.0,0.0,12
+Rocco Reitz,1174726,RB Leipzig,midfielder,9.528,2.5,0.0,12
+Patrick Dorgu,1526560,Manchester United,forward,10.463333333333336,0.0,0.0,10
+Diogo Dalot,751550,Manchester United,defender,8.553333333333335,0.0,0.0,9
+Tidiam Gomis,1482733,RB Leipzig,forward,8.456666666666667,0.0,0.0,8
+Tyler Fletcher,1676985,Manchester United,midfielder,4.720000000000001,2.5,0.0,7
+Shea Lacey,1436260,Manchester United,forward,4.119999999999999,0.0,0.0,4
+Lukas Klostermann,526657,RB Leipzig,defender,0.0,0.0,0.0,0
+Reece Munro,1526695,Manchester United,defender,0.0,0.0,0.0,0
+Max Finkgräfe,1529161,RB Leipzig,defender,0.0,0.0,0.0,0
+Abdoul Koné,1643776,RB Leipzig,defender,0.0,0.0,0.0,0
+Daniel Armer,1726964,Manchester United,defender,0.0,0.0,0.0,0
+Harry Amass,1430832,Manchester United,midfielder,0.0,0.0,0.0,0
+Jim Thwaites,1610953,Manchester United,midfielder,0.0,0.0,0.0,0
+Amad Diallo,1070052,Manchester United,forward,0.0,0.0,0.0,0
+Johan Bakayoko,1203194,RB Leipzig,forward,0.0,0.0,0.0,0
+Andrija Maksimović,1482209,RB Leipzig,forward,0.0,0.0,0.0,0
+Manchester United Keepers,10260,Manchester United,goalkeeper,31.340000000000003,12.0,0.0,43
+RB Leipzig Keepers,178475,RB Leipzig,goalkeeper,21.64,12.0,0.0,34
