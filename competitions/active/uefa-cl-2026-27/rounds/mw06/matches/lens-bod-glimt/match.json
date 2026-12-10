@@ -1,0 +1,14 @@
+{
+  "competition_slug": "uefa-cl-2026-27",
+  "round_slug": "mw06",
+  "match_slug": "lens-bod-glimt",
+  "fotmob_match_id": 6106415,
+  "source_url": "https://www.fotmob.com/en-GB/matches/bodoglimt-vs-lens/2dxuyl#6106415:tab=stats",
+  "home_team": "Lens",
+  "away_team": "Bodø/Glimt",
+  "raw_json_path": "intermediates/Lens_Vs_BodGlimt.json",
+  "final_points_path": "final-points.csv",
+  "validation_status": "validated",
+  "scoring_policy_version": "1.0",
+  "file_hashes": {}
+}

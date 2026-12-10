@@ -1,0 +1,15 @@
+{
+  "match_id": 6106399,
+  "home_team": "VfB Stuttgart",
+  "away_team": "Lille",
+  "source_url": "https://www.fotmob.com/en-GB/matches/lille-vs-vfb-stuttgart/2yfr5h#6106399",
+  "json_path": "competitions/active/uefa-cl-2026-27/rounds/mw06/matches/vfb-stuttgart-lille/intermediates/VfBStuttgart_Vs_Lille.json",
+  "visual_links": {
+    "match_page": "https://www.fotmob.com/en-GB/matches/lille-vs-vfb-stuttgart/2yfr5h",
+    "stats_tab": "https://www.fotmob.com/en-GB/matches/lille-vs-vfb-stuttgart/2yfr5h#6106399:tab=stats",
+    "lineup_tab": "https://www.fotmob.com/en-GB/matches/lille-vs-vfb-stuttgart/2yfr5h#6106399:tab=lineups",
+    "commentary_tab": "https://www.fotmob.com/en-GB/matches/lille-vs-vfb-stuttgart/2yfr5h#6106399:tab=commentary",
+    "api_match_details": "https://www.fotmob.com/api/data/matchDetails?matchId=6106399"
+  },
+  "note": "visual_links are for browser viewing only; scoring uses the saved JSON file."
+}

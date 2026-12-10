@@ -1,0 +1,15 @@
+{
+  "match_id": 6106302,
+  "home_team": "PSV Eindhoven",
+  "away_team": "Atlético Madrid",
+  "source_url": "https://www.fotmob.com/en-GB/matches/psv-eindhoven-vs-atletico-madrid/2ueh59#6106302:tab=stats",
+  "json_path": "competitions/active/uefa-cl-2026-27/rounds/mw06/matches/psv-eindhoven-atletico-madrid/intermediates/PSVEindhoven_Vs_AtlticoMadrid.json",
+  "visual_links": {
+    "match_page": "https://www.fotmob.com/en-GB/matches/psv-eindhoven-vs-atletico-madrid/2ueh59",
+    "stats_tab": "https://www.fotmob.com/en-GB/matches/psv-eindhoven-vs-atletico-madrid/2ueh59#6106302:tab=stats",
+    "lineup_tab": "https://www.fotmob.com/en-GB/matches/psv-eindhoven-vs-atletico-madrid/2ueh59#6106302:tab=lineups",
+    "commentary_tab": "https://www.fotmob.com/en-GB/matches/psv-eindhoven-vs-atletico-madrid/2ueh59#6106302:tab=commentary",
+    "api_match_details": "https://www.fotmob.com/api/data/matchDetails?matchId=6106302"
+  },
+  "note": "visual_links are for browser viewing only; scoring uses the saved JSON file."
+}

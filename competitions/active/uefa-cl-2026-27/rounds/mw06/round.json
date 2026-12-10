@@ -102,10 +102,52 @@
       "home_team": "Arsenal",
       "away_team": "Real Madrid",
       "status": "scored"
+    },
+    {
+      "match_slug": "borussia-dortmund-inter",
+      "fotmob_match_id": 6106270,
+      "home_team": "Borussia Dortmund",
+      "away_team": "Inter",
+      "status": "scored"
+    },
+    {
+      "match_slug": "lask-fenerbahce",
+      "fotmob_match_id": 6106407,
+      "home_team": "LASK",
+      "away_team": "Fenerbahçe",
+      "status": "scored"
+    },
+    {
+      "match_slug": "lens-bod-glimt",
+      "fotmob_match_id": 6106415,
+      "home_team": "Lens",
+      "away_team": "Bodø/Glimt",
+      "status": "scored"
+    },
+    {
+      "match_slug": "liverpool-fc-porto",
+      "fotmob_match_id": 6106247,
+      "home_team": "Liverpool",
+      "away_team": "FC Porto",
+      "status": "scored"
+    },
+    {
+      "match_slug": "psv-eindhoven-atletico-madrid",
+      "fotmob_match_id": 6106302,
+      "home_team": "PSV Eindhoven",
+      "away_team": "Atlético Madrid",
+      "status": "scored"
+    },
+    {
+      "match_slug": "vfb-stuttgart-lille",
+      "fotmob_match_id": 6106399,
+      "home_team": "VfB Stuttgart",
+      "away_team": "Lille",
+      "status": "scored"
     }
   ],
   "squad_lock_state": "locked",
-  "scoring_state": "in_progress",
+  "scoring_state": "complete",
   "publication_state": "published",
   "algorithm_version": "1.0"
 }

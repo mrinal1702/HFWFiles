@@ -1,0 +1,39 @@
+player_id,player_name,team_id,team_name,usual_playing_position_id,role,stat_points_weighted,stat_points_dispossessed_formula,stat_points_minutes,stat_points_total,minutes_played_derived,goals_for_while_on_field,goals_against_while_on_field,endowed_points,total_points
+605224,Federico Dimarco,8636,Internazionale,2,midfielder,42.806,3.0,2.966666666666667,48.772666666666666,90.0,1,1,5.0,53.772666666666666
+1002058,Nico Schlotterbeck,9789,Borussia Dortmund,1,defender,37.35,1.8,3.0,42.15,90.0,2,1,5.0,47.15
+448540,Serhou Guirassy,9789,Borussia Dortmund,3,forward,33.17999999999999,4.1,3.0,40.279999999999994,90.0,2,1,6.0,46.279999999999994
+792429,Joey Veerman,9789,Borussia Dortmund,2,midfielder,30.476000000000003,3.0,3.0,36.476,90.0,2,1,7.0,43.476
+966019,Felix Nmecha,9789,Borussia Dortmund,2,midfielder,31.568,-1.4000000000000004,3.0,33.168,90.0,2,1,7.0,40.168
+1047667,Maximilian Beier,9789,Borussia Dortmund,2,midfielder,24.482,3.0,1.0333333333333332,28.51533333333333,31.0,2,0,6.5,35.01533333333333
+1479742,Joane Gadou,9789,Borussia Dortmund,1,defender,24.964999999999996,0.6000000000000001,3.0,28.564999999999998,90.0,2,1,5.0,33.565
+690230,Lautaro Martínez,8636,Internazionale,3,forward,18.48,5.0,3.0,26.48,90.0,1,2,3.0,29.48
+521318,Manuel Akanji,8636,Internazionale,1,defender,23.115000000000002,3.0,3.0,29.115000000000002,90.0,1,2,0.0,29.115000000000002
+1050158,Fábio Silva,9789,Borussia Dortmund,3,forward,16.78,4.1,1.0,21.880000000000003,30.0,2,0,6.0,27.880000000000003
+659272,Julian Ryerson,9789,Borussia Dortmund,2,midfielder,17.324,1.9,2.966666666666667,22.190666666666665,90.0,1,1,5.0,27.190666666666665
+1410437,Aleksandar Stanković,8636,Internazionale,2,midfielder,19.761999999999997,1.9,2.2,23.861999999999995,66.0,1,2,3.0,26.861999999999995
+611223,Benjamin Pavard,8636,Internazionale,1,defender,19.19,3.0,3.0,25.19,90.0,1,2,0.0,25.19
+1663094,Filippo Mane,9789,Borussia Dortmund,1,defender,13.705,3.0,3.0,19.705,90.0,2,1,5.0,24.705
+541820,Nicolò Barella,8636,Internazionale,2,midfielder,13.595999999999997,1.9,2.966666666666667,18.462666666666664,90.0,1,1,5.0,23.462666666666664
+889535,Yann Aurel Bisseck,8636,Internazionale,1,defender,15.690000000000001,3.0,3.0,21.69,90.0,1,2,0.0,21.69
+1089685,Carney Chukwuemeka,9789,Borussia Dortmund,2,midfielder,13.846,1.9,2.0,17.746000000000002,60.0,0,1,3.0,20.746000000000002
+621562,Marcus Thuram,8636,Internazionale,3,forward,10.240000000000002,5.0,2.1333333333333333,17.373333333333335,64.0,1,1,3.0,20.373333333333335
+1254234,Ethan Nwaneri,9789,Borussia Dortmund,2,midfielder,8.983999999999998,3.0,2.0,13.983999999999998,60.0,0,1,3.0,16.983999999999998
+1287373,Jobe Bellingham,9789,Borussia Dortmund,2,midfielder,6.457999999999999,3.0,1.0,10.457999999999998,30.0,2,0,6.5,16.958
+894803,Djed Spence,8636,Internazionale,1,defender,14.030000000000001,1.8,0.8666666666666667,16.69666666666667,26.0,0,1,0.0,16.69666666666667
+1254297,Andy Diouf,8636,Internazionale,2,midfielder,7.112000000000001,1.9,2.1333333333333333,11.145333333333333,64.0,1,1,5.0,16.145333333333333
+559065,Ramy Bensebaini,9789,Borussia Dortmund,2,midfielder,7.263999999999999,3.0,1.9666666666666666,12.230666666666666,59.0,0,1,3.0,15.230666666666666
+1382000,Petar Sučić,8636,Internazionale,2,midfielder,7.390000000000001,0.7999999999999998,3.0,11.190000000000001,90.0,1,2,3.0,14.190000000000001
+1367618,Francesco Pio Esposito,8636,Internazionale,3,forward,4.7,5.0,0.8666666666666667,10.566666666666666,26.0,0,1,0.0,10.566666666666666
+362212,Piotr Zieliński,8636,Internazionale,2,midfielder,3.54,3.0,0.8,7.34,24.0,0,0,2.5,9.84
+263653,John Stones,8636,Internazionale,1,defender,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0
+1413923,Francesco Stante,8636,Internazionale,1,defender,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0
+1750565,Kauã Prates,9789,Borussia Dortmund,1,defender,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0
+1830575,Leonardo Bovio,8636,Internazionale,1,defender,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0
+1845215,Jan-Luca Riedl,9789,Borussia Dortmund,1,defender,0.34,3.0,0.03333333333333333,0.0,0.0,0,0,0.0,0.0
+73167,Henrikh Mkhitaryan,8636,Internazionale,2,midfielder,0.224,3.0,0.03333333333333333,0.0,0.0,0,0,0.0,0.0
+933768,Curtis Jones,8636,Internazionale,2,midfielder,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0
+1114635,Luis Henrique,8636,Internazionale,2,midfielder,-0.172,1.9,0.03333333333333333,0.0,0.0,0,0,0.0,0.0
+1729839,Enzo Duarte,9789,Borussia Dortmund,2,midfielder,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0
+1845223,Miguel Adje,9789,Borussia Dortmund,2,midfielder,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0
+1199383,Ange-Yoan Bonny,8636,Internazionale,3,forward,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0
+1692797,Mathis Albert,9789,Borussia Dortmund,3,forward,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0

@@ -1,0 +1,14 @@
+{
+  "competition_slug": "uefa-cl-2026-27",
+  "round_slug": "mw06",
+  "match_slug": "lask-fenerbahce",
+  "fotmob_match_id": 6106407,
+  "source_url": "https://www.fotmob.com/en-GB/matches/fenerbahce-vs-lask/2vsqgh#6106407",
+  "home_team": "LASK",
+  "away_team": "Fenerbahçe",
+  "raw_json_path": "intermediates/LASK_Vs_Fenerbahe.json",
+  "final_points_path": "final-points.csv",
+  "validation_status": "validated",
+  "scoring_policy_version": "1.0",
+  "file_hashes": {}
+}

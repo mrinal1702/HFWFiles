@@ -1,0 +1,40 @@
+player_name,player_id,team_name,position,stats_score,endowment_score,shootout_score,final_score
+Alexsandro Ribeiro,1186553,Lille,defender,38.665,10.0,0.0,49
+Isaac Cossier,1680590,Lille,defender,29.605,10.0,0.0,40
+Nabil Bentaleb,500520,Lille,midfielder,30.84,7.0,0.0,38
+Soriba Diaoune,1684579,Lille,forward,32.376666666666665,3.0,0.0,35
+Nathan Ngoy,1252070,Lille,defender,25.255000000000003,10.0,0.0,35
+Ayase Ueda,942393,Lille,forward,31.49333333333333,3.0,0.0,34
+Nikolas Nartey,869298,VfB Stuttgart,midfielder,30.834,3.0,0.0,34
+Bilal El Khannouss,1340895,VfB Stuttgart,midfielder,29.062,3.0,0.0,32
+Angelo Stiller,1071186,VfB Stuttgart,midfielder,28.712,3.0,0.0,32
+Chris Führich,892679,VfB Stuttgart,midfielder,26.723333333333333,3.0,0.0,30
+Ramon Hendriks,1125187,VfB Stuttgart,defender,24.295,5.0,0.0,29
+Luca Jaquez,1270002,VfB Stuttgart,defender,23.885,5.0,0.0,29
+Benjamin André,148830,Lille,midfielder,21.028,7.0,0.0,28
+Ngal Ayel Mukau,1428153,Lille,midfielder,18.58,7.0,0.0,26
+Romain Perraud,815465,Lille,defender,15.573333333333334,10.0,0.0,26
+Hákon Arnar Haraldsson,1044470,Lille,forward,21.07333333333333,3.0,0.0,24
+Ameen Al Dakhil,1279764,VfB Stuttgart,defender,14.466666666666669,5.0,0.0,19
+Jamie Leweling,1074968,VfB Stuttgart,forward,16.36,0.0,0.0,16
+Finn Jeltsch,1487877,VfB Stuttgart,defender,10.288333333333334,5.0,0.0,15
+Josha Vagnoman,928454,VfB Stuttgart,defender,7.435,5.0,0.0,12
+Deniz Undav,661519,VfB Stuttgart,midfielder,8.249333333333334,3.0,0.0,11
+Dženan Pejčinović,1366602,VfB Stuttgart,forward,11.18,0.0,0.0,11
+Maurits Kjærgaard,1070404,Lille,midfielder,7.464666666666667,2.5,0.0,10
+Ermedin Demirović,840241,VfB Stuttgart,forward,9.74,0.0,0.0,10
+Olivier Giroud,46469,Lille,forward,9.723333333333333,0.0,0.0,10
+Calvin Verdonk,622137,Lille,defender,4.391666666666667,5.0,0.0,9
+Gaëtan Perrin,708435,Lille,forward,8.426666666666666,0.0,0.0,8
+Tiago Tomás,1164506,VfB Stuttgart,forward,8.216666666666665,0.0,0.0,8
+Leo Sauer,1425998,VfB Stuttgart,forward,3.296666666666667,0.0,0.0,3
+Lorenz Assignon,1192406,VfB Stuttgart,defender,0.0,0.0,0.0,0
+Loun Srdanovic,1660370,Lille,defender,0.0,0.0,0.0,0
+Maxima Goffi,1793784,Lille,defender,0.0,0.0,0.0,0
+Grischa Prömel,625175,VfB Stuttgart,midfielder,0.0,0.0,0.0,0
+Atakan Karazor,684983,VfB Stuttgart,midfielder,0.0,0.0,0.0,0
+Osame Sahraoui,988160,Lille,forward,0.0,0.0,0.0,0
+Dilane Bakwa,1079539,Lille,forward,0.0,0.0,0.0,0
+Ethan Mbappé,1426809,Lille,forward,0.0,0.0,0.0,0
+Lille Keepers,8639,Lille,goalkeeper,12.62,18.0,0.0,31
+VfB Stuttgart Keepers,10269,VfB Stuttgart,goalkeeper,17.5,12.0,0.0,30

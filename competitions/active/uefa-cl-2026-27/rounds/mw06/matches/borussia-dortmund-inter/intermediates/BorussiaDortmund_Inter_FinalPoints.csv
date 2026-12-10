@@ -1,0 +1,41 @@
+player_name,player_id,team_name,position,stats_score,endowment_score,shootout_score,final_score
+Federico Dimarco,605224,Internazionale,midfielder,48.772666666666666,5.0,0.0,54
+Nico Schlotterbeck,1002058,Borussia Dortmund,defender,42.15,5.0,0.0,47
+Serhou Guirassy,448540,Borussia Dortmund,forward,40.28,6.0,0.0,46
+Joey Veerman,792429,Borussia Dortmund,midfielder,36.476,7.0,0.0,43
+Felix Nmecha,966019,Borussia Dortmund,midfielder,33.168,7.0,0.0,40
+Maximilian Beier,1047667,Borussia Dortmund,midfielder,28.51533333333333,6.5,0.0,35
+Joane Gadou,1479742,Borussia Dortmund,defender,28.565,5.0,0.0,34
+Lautaro Martínez,690230,Internazionale,forward,26.48,3.0,0.0,29
+Manuel Akanji,521318,Internazionale,defender,29.115,0.0,0.0,29
+Fábio Silva,1050158,Borussia Dortmund,forward,21.880000000000003,6.0,0.0,28
+Julian Ryerson,659272,Borussia Dortmund,midfielder,22.190666666666665,5.0,0.0,27
+Aleksandar Stanković,1410437,Internazionale,midfielder,23.861999999999995,3.0,0.0,27
+Benjamin Pavard,611223,Internazionale,defender,25.19,0.0,0.0,25
+Filippo Mane,1663094,Borussia Dortmund,defender,19.705,5.0,0.0,25
+Nicolò Barella,541820,Internazionale,midfielder,18.462666666666664,5.0,0.0,23
+Yann Aurel Bisseck,889535,Internazionale,defender,21.69,0.0,0.0,22
+Carney Chukwuemeka,1089685,Borussia Dortmund,midfielder,17.746000000000002,3.0,0.0,21
+Marcus Thuram,621562,Internazionale,forward,17.373333333333335,3.0,0.0,20
+Ethan Nwaneri,1254234,Borussia Dortmund,midfielder,13.983999999999998,3.0,0.0,17
+Jobe Bellingham,1287373,Borussia Dortmund,midfielder,10.457999999999998,6.5,0.0,17
+Djed Spence,894803,Internazionale,defender,16.69666666666667,0.0,0.0,17
+Andy Diouf,1254297,Internazionale,midfielder,11.145333333333332,5.0,0.0,16
+Ramy Bensebaini,559065,Borussia Dortmund,midfielder,12.230666666666666,3.0,0.0,15
+Petar Sučić,1382000,Internazionale,midfielder,11.19,3.0,0.0,14
+Francesco Pio Esposito,1367618,Internazionale,forward,10.566666666666666,0.0,0.0,11
+Piotr Zieliński,362212,Internazionale,midfielder,7.34,2.5,0.0,10
+John Stones,263653,Internazionale,defender,0.0,0.0,0.0,0
+Francesco Stante,1413923,Internazionale,defender,0.0,0.0,0.0,0
+Kauã Prates,1750565,Borussia Dortmund,defender,0.0,0.0,0.0,0
+Leonardo Bovio,1830575,Internazionale,defender,0.0,0.0,0.0,0
+Jan-Luca Riedl,1845215,Borussia Dortmund,defender,0.0,0.0,0.0,0
+Henrikh Mkhitaryan,73167,Internazionale,midfielder,0.0,0.0,0.0,0
+Curtis Jones,933768,Internazionale,midfielder,0.0,0.0,0.0,0
+Luis Henrique,1114635,Internazionale,midfielder,0.0,0.0,0.0,0
+Enzo Duarte,1729839,Borussia Dortmund,midfielder,0.0,0.0,0.0,0
+Miguel Adje,1845223,Borussia Dortmund,midfielder,0.0,0.0,0.0,0
+Ange-Yoan Bonny,1199383,Internazionale,forward,0.0,0.0,0.0,0
+Mathis Albert,1692797,Borussia Dortmund,forward,0.0,0.0,0.0,0
+Internazionale Keepers,8636,Internazionale,goalkeeper,24.360000000000003,6.0,0.0,30
+Borussia Dortmund Keepers,9789,Borussia Dortmund,goalkeeper,15.96,12.0,0.0,28

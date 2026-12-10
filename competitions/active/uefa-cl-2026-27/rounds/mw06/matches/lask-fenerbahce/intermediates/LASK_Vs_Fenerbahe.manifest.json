@@ -1,0 +1,15 @@
+{
+  "match_id": 6106407,
+  "home_team": "LASK",
+  "away_team": "Fenerbahçe",
+  "source_url": "https://www.fotmob.com/en-GB/matches/fenerbahce-vs-lask/2vsqgh#6106407",
+  "json_path": "competitions/active/uefa-cl-2026-27/rounds/mw06/matches/lask-fenerbahce/intermediates/LASK_Vs_Fenerbahe.json",
+  "visual_links": {
+    "match_page": "https://www.fotmob.com/en-GB/matches/fenerbahce-vs-lask/2vsqgh",
+    "stats_tab": "https://www.fotmob.com/en-GB/matches/fenerbahce-vs-lask/2vsqgh#6106407:tab=stats",
+    "lineup_tab": "https://www.fotmob.com/en-GB/matches/fenerbahce-vs-lask/2vsqgh#6106407:tab=lineups",
+    "commentary_tab": "https://www.fotmob.com/en-GB/matches/fenerbahce-vs-lask/2vsqgh#6106407:tab=commentary",
+    "api_match_details": "https://www.fotmob.com/api/data/matchDetails?matchId=6106407"
+  },
+  "note": "visual_links are for browser viewing only; scoring uses the saved JSON file."
+}

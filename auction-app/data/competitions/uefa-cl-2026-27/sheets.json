@@ -822,6 +822,54 @@
       "gw": 6,
       "fotmob_match_id": 6106258,
       "file": "Arsenal_RealMadrid_FinalPoints.csv"
+    },
+    {
+      "slug": "borussia-dortmund-inter",
+      "title": "Borussia Dortmund vs Inter",
+      "subtitle": "UEFA Champions League · Matchweek 6",
+      "gw": 6,
+      "fotmob_match_id": 6106270,
+      "file": "BorussiaDortmund_Inter_FinalPoints.csv"
+    },
+    {
+      "slug": "lask-fenerbahce",
+      "title": "LASK vs Fenerbahçe",
+      "subtitle": "UEFA Champions League · Matchweek 6",
+      "gw": 6,
+      "fotmob_match_id": 6106407,
+      "file": "LASK_Fenerbahe_FinalPoints.csv"
+    },
+    {
+      "slug": "lens-bod-glimt",
+      "title": "Lens vs Bodø/Glimt",
+      "subtitle": "UEFA Champions League · Matchweek 6",
+      "gw": 6,
+      "fotmob_match_id": 6106415,
+      "file": "Lens_BodGlimt_FinalPoints.csv"
+    },
+    {
+      "slug": "liverpool-fc-porto",
+      "title": "Liverpool vs FC Porto",
+      "subtitle": "UEFA Champions League · Matchweek 6",
+      "gw": 6,
+      "fotmob_match_id": 6106247,
+      "file": "Liverpool_FCPorto_FinalPoints.csv"
+    },
+    {
+      "slug": "psv-eindhoven-atletico-madrid",
+      "title": "PSV Eindhoven vs Atlético Madrid",
+      "subtitle": "UEFA Champions League · Matchweek 6",
+      "gw": 6,
+      "fotmob_match_id": 6106302,
+      "file": "PSVEindhoven_AtlticoMadrid_FinalPoints.csv"
+    },
+    {
+      "slug": "vfb-stuttgart-lille",
+      "title": "VfB Stuttgart vs Lille",
+      "subtitle": "UEFA Champions League · Matchweek 6",
+      "gw": 6,
+      "fotmob_match_id": 6106399,
+      "file": "VfBStuttgart_Lille_FinalPoints.csv"
     }
   ]
 }
