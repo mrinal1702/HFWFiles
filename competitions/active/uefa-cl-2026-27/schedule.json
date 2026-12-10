@@ -46,6 +46,24 @@
       "raise_deadline_at": "2026-12-08T15:15:00+00:00",
       "hard_deadline_at": "2026-12-08T16:15:00+00:00",
       "first_kickoff_at": "2026-12-08T17:45:00+00:00"
+    },
+    {
+      "round_slug": "mw07",
+      "round_number": 7,
+      "display_name": "Matchweek 7",
+      "initiation_deadline_at": "2027-01-19T14:15:00+00:00",
+      "raise_deadline_at": "2027-01-19T15:15:00+00:00",
+      "hard_deadline_at": "2027-01-19T16:15:00+00:00",
+      "first_kickoff_at": "2027-01-19T17:45:00+00:00"
+    },
+    {
+      "round_slug": "mw08",
+      "round_number": 8,
+      "display_name": "Matchweek 8",
+      "initiation_deadline_at": "2027-01-27T14:15:00+00:00",
+      "raise_deadline_at": "2027-01-27T15:15:00+00:00",
+      "hard_deadline_at": "2027-01-27T16:15:00+00:00",
+      "first_kickoff_at": "2027-01-27T17:45:00+00:00"
     }
   ]
 }
