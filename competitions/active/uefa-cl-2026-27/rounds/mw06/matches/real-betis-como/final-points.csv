@@ -1,0 +1,42 @@
+player_name,player_id,team_name,position,stats_score,endowment_score,shootout_score,final_score
+Jacobo Ramón,1413963,Como,defender,37.425,10.0,0.0,47
+Nico Paz,1347574,Como,midfielder,37.024,5.0,0.0,42
+Álex Valle,1384881,Como,defender,28.754999999999995,10.0,0.0,39
+Diego Llorente,420568,Real Betis,defender,28.500000000000004,10.0,0.0,38
+Trevoh Chalobah,793907,Como,defender,26.435,10.0,0.0,36
+Natan,1188375,Real Betis,defender,19.92833333333333,10.0,0.0,30
+Lucas Da Cunha,1076647,Como,midfielder,24.33,5.0,0.0,29
+Maxence Caqueret,846000,Como,midfielder,22.19933333333333,5.0,0.0,27
+Isco,191315,Real Betis,midfielder,20.41,5.0,0.0,25
+Facundo Bernal,1436133,Real Betis,midfielder,20.286,5.0,0.0,25
+Fran García,750028,Real Betis,defender,14.445,10.0,0.0,24
+Marc-Oliver Kempf,355356,Como,defender,14.05,10.0,0.0,24
+Antony,967622,Real Betis,midfielder,15.779333333333334,5.0,0.0,21
+Abdessamad Ezzalzouli,1209399,Real Betis,midfielder,15.558000000000002,5.0,0.0,21
+Yan Couto,1109171,Como,midfielder,15.472,5.0,0.0,20
+Aitor Ruibal,676533,Real Betis,defender,10.005,10.0,0.0,20
+Dani Ceballos,531629,Real Betis,midfielder,14.037333333333336,5.0,0.0,19
+Máximo Perrone,1336582,Como,midfielder,13.880666666666668,5.0,0.0,19
+Valentín Gómez,1338016,Real Betis,defender,12.596666666666666,5.0,0.0,18
+Assane Diao,1434889,Como,forward,16.64333333333333,0.0,0.0,17
+Juan Hernández,852071,Real Betis,forward,15.836666666666666,0.0,0.0,16
+Anastasios Douvikas,873270,Como,forward,15.47,0.0,0.0,15
+Ángel Ortiz,1580522,Real Betis,defender,10.225,5.0,0.0,15
+Troy Parrott,942365,Real Betis,forward,12.433333333333332,0.0,0.0,12
+Martin Baturina,1215064,Como,forward,11.696666666666667,0.0,0.0,12
+Ivan Smolčić,1353289,Como,defender,6.171666666666667,5.0,0.0,11
+Pablo Fornals,683450,Real Betis,midfielder,8.108666666666666,2.5,0.0,11
+Rodrigo Riquelme,1072200,Real Betis,forward,8.226666666666667,0.0,0.0,8
+Samuele Ricci,941656,Como,midfielder,3.3473333333333333,2.5,0.0,6
+Marc Bartra,195305,Real Betis,defender,0.0,0.0,0.0,0
+Júnior Firpo,743192,Real Betis,defender,0.0,0.0,0.0,0
+Alberto Dossena,822789,Como,defender,0.0,0.0,0.0,0
+Kaiki,1459564,Como,defender,0.0,0.0,0.0,0
+Marc Roca,640220,Real Betis,midfielder,0.0,0.0,0.0,0
+Álvaro Fidalgo,895954,Real Betis,midfielder,0.0,0.0,0.0,0
+Nelson Deossa,1315711,Real Betis,midfielder,0.0,0.0,0.0,0
+Mattia Liberali,1593861,Como,midfielder,0.0,0.0,0.0,0
+Matteo Papaccioli,1817857,Como,midfielder,0.0,0.0,0.0,0
+José Antonio Morante,1793845,Real Betis,forward,0.0,0.0,0.0,0
+Real Betis Keepers,8603,Real Betis,goalkeeper,12.000000000000002,18.0,0.0,30
+Como Keepers,10171,Como,goalkeeper,11.54,18.0,0.0,30

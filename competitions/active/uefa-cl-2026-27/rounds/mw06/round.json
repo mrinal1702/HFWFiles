@@ -81,6 +81,27 @@
       "home_team": "Napoli",
       "away_team": "Club Brugge",
       "status": "scored"
+    },
+    {
+      "match_slug": "real-betis-como",
+      "fotmob_match_id": 6106301,
+      "home_team": "Real Betis",
+      "away_team": "Como",
+      "status": "scored"
+    },
+    {
+      "match_slug": "slovan-bratislava-shakhtar-donetsk",
+      "fotmob_match_id": 6106395,
+      "home_team": "Slovan Bratislava",
+      "away_team": "Shakhtar Donetsk",
+      "status": "scored"
+    },
+    {
+      "match_slug": "arsenal-real-madrid",
+      "fotmob_match_id": 6106258,
+      "home_team": "Arsenal",
+      "away_team": "Real Madrid",
+      "status": "scored"
     }
   ],
   "squad_lock_state": "locked",

@@ -1,0 +1,43 @@
+player_name,player_id,team_name,position,stats_score,endowment_score,shootout_score,final_score
+Kylian Mbappé,701154,Real Madrid,forward,50.98,12.0,0.0,63
+Yan Diomande,1735453,Real Madrid,midfielder,42.81,9.0,0.0,52
+Declan Rice,654096,Arsenal,midfielder,49.99,1.0,0.0,51
+Eduardo Camavinga,1015185,Real Madrid,midfielder,38.53,9.0,0.0,48
+Arda Güler,1253890,Real Madrid,midfielder,30.804666666666662,9.0,0.0,40
+Dean Huijsen,1367619,Real Madrid,defender,39.535,0.0,0.0,40
+Aurélien Tchouaméni,914458,Real Madrid,midfielder,29.998,9.0,0.0,39
+Jude Bellingham,1077894,Real Madrid,midfielder,29.75,9.0,0.0,39
+Viktor Gyökeres,664500,Arsenal,forward,27.18,6.0,0.0,33
+Federico Valverde,743533,Real Madrid,defender,30.34166666666667,0.0,0.0,30
+Jurriën Timber,942381,Arsenal,defender,35.445,-10.0,0.0,25
+Martin Ødegaard,534670,Arsenal,midfielder,24.138,1.0,0.0,25
+Ibrahima Konaté,820140,Real Madrid,defender,22.995,0.0,0.0,23
+Marc Cucurella,873289,Real Madrid,defender,22.725,0.0,0.0,23
+Myles Lewis-Skelly,1406436,Arsenal,midfielder,20.496,1.0,0.0,21
+Gabriel,795179,Arsenal,defender,26.915000000000003,-10.0,0.0,17
+Christos Tzolis,1157237,Arsenal,midfielder,14.95,1.0,0.0,16
+Noni Madueke,1084981,Arsenal,midfielder,14.224000000000002,1.0,0.0,15
+William Saliba,955406,Arsenal,defender,9.925,5.0,0.0,15
+Max Dowman,1635773,Arsenal,forward,14.45,0.0,0.0,14
+Bruno Guimarães,850354,Arsenal,midfielder,11.356,2.5,0.0,14
+Riccardo Calafiori,1105912,Arsenal,defender,7.375,5.0,0.0,12
+Denzel Dumfries,593118,Real Madrid,defender,6.383333333333334,5.0,0.0,11
+Mikel Merino,574645,Arsenal,midfielder,3.172,2.5,0.0,6
+Ezri Konsa,710159,Arsenal,defender,13.265,-10.0,0.0,3
+Piero Hincapié,1137667,Arsenal,defender,11.114999999999998,-10.0,0.0,1
+Antonio Rüdiger,276738,Real Madrid,defender,0.0,0.0,0.0,0
+Trent Alexander-Arnold,760712,Real Madrid,defender,0.0,0.0,0.0,0
+Ben White,776151,Arsenal,defender,0.0,0.0,0.0,0
+Éder Militão,844415,Real Madrid,defender,0.0,0.0,0.0,0
+Álvaro Carreras,1190025,Real Madrid,defender,0.0,0.0,0.0,0
+Cristhian Mosquera,1298907,Arsenal,defender,0.0,0.0,0.0,0
+Bernardo Silva,488139,Real Madrid,midfielder,0.0,0.0,0.0,0
+Eberechi Eze,818975,Arsenal,midfielder,0.0,0.0,0.0,0
+Thiago Pitarch,1796908,Real Madrid,midfielder,0.0,0.0,0.0,0
+Kai Havertz,749736,Arsenal,forward,0.0,0.0,0.0,0
+Brahim Díaz,750027,Real Madrid,forward,0.0,0.0,0.0,0
+Vinícius Júnior,846033,Real Madrid,forward,0.0,0.0,0.0,0
+Endrick,1406729,Real Madrid,forward,0.0,0.0,0.0,0
+Carlos Espí,1610744,Real Madrid,forward,0.0,0.0,0.0,0
+Real Madrid Keepers,8633,Real Madrid,goalkeeper,14.16,6.0,0.0,20
+Arsenal Keepers,9825,Arsenal,goalkeeper,13.04,-6.0,0.0,7

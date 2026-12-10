@@ -798,6 +798,30 @@
       "gw": 6,
       "fotmob_match_id": 6106319,
       "file": "Napoli_ClubBrugge_FinalPoints.csv"
+    },
+    {
+      "slug": "real-betis-como",
+      "title": "Real Betis vs Como",
+      "subtitle": "UEFA Champions League · Matchweek 6",
+      "gw": 6,
+      "fotmob_match_id": 6106301,
+      "file": "RealBetis_Como_FinalPoints.csv"
+    },
+    {
+      "slug": "slovan-bratislava-shakhtar-donetsk",
+      "title": "Slovan Bratislava vs Shakhtar Donetsk",
+      "subtitle": "UEFA Champions League · Matchweek 6",
+      "gw": 6,
+      "fotmob_match_id": 6106395,
+      "file": "SlovanBratislava_ShakhtarDonetsk_FinalPoints.csv"
+    },
+    {
+      "slug": "arsenal-real-madrid",
+      "title": "Arsenal vs Real Madrid",
+      "subtitle": "UEFA Champions League · Matchweek 6",
+      "gw": 6,
+      "fotmob_match_id": 6106258,
+      "file": "Arsenal_RealMadrid_FinalPoints.csv"
     }
   ]
 }

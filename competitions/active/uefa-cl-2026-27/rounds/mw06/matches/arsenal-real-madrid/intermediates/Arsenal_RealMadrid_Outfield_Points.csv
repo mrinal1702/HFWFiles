@@ -1,0 +1,41 @@
+player_id,player_name,team_id,team_name,usual_playing_position_id,role,stat_points_weighted,stat_points_dispossessed_formula,stat_points_minutes,stat_points_total,minutes_played_derived,goals_for_while_on_field,goals_against_while_on_field,endowed_points,total_points
+701154,Kylian Mbappé,8633,Real Madrid,3,forward,45.68,2.3,3.0,50.98,90.0,4,2,12.0,62.98
+1735453,Yan Diomande,8633,Real Madrid,2,midfielder,37.91,1.9,3.0,42.809999999999995,90.0,4,2,9.0,51.809999999999995
+654096,Declan Rice,9825,Arsenal,2,midfielder,43.989999999999995,3.0,3.0,49.989999999999995,90.0,2,4,1.0,50.989999999999995
+1015185,Eduardo Camavinga,8633,Real Madrid,2,midfielder,32.53,3.0,3.0,38.53,90.0,4,2,9.0,47.53
+1253890,Arda Güler,8633,Real Madrid,2,midfielder,25.938,1.9,2.966666666666667,30.804666666666662,90.0,4,2,9.0,39.80466666666666
+1367619,Dean Huijsen,8633,Real Madrid,1,defender,33.535,3.0,3.0,39.535,90.0,4,2,0.0,39.535
+914458,Aurélien Tchouaméni,8633,Real Madrid,2,midfielder,23.997999999999998,3.0,3.0,29.997999999999998,90.0,4,2,9.0,38.998
+1077894,Jude Bellingham,8633,Real Madrid,2,midfielder,25.95,0.7999999999999998,3.0,29.75,90.0,4,2,9.0,38.75
+664500,Viktor Gyökeres,9825,Arsenal,3,forward,20.080000000000002,4.1,3.0,27.18,90.0,2,4,6.0,33.18
+743533,Federico Valverde,8633,Real Madrid,1,defender,24.475,3.0,2.8666666666666667,30.34166666666667,86.0,4,2,0.0,30.34166666666667
+942381,Jurriën Timber,9825,Arsenal,1,defender,30.645,1.8,3.0,35.445,90.0,2,4,-10.0,25.445
+534670,Martin Ødegaard,9825,Arsenal,2,midfielder,18.938000000000002,3.0,2.2,24.138,66.0,2,4,1.0,25.138
+820140,Ibrahima Konaté,8633,Real Madrid,1,defender,16.994999999999997,3.0,3.0,22.994999999999997,90.0,4,2,0.0,22.994999999999997
+873289,Marc Cucurella,8633,Real Madrid,1,defender,16.724999999999998,3.0,3.0,22.724999999999998,90.0,4,2,0.0,22.724999999999998
+1406436,Myles Lewis-Skelly,9825,Arsenal,2,midfielder,15.996,3.0,1.5,20.496000000000002,46.0,2,4,1.0,21.496000000000002
+795179,Gabriel,9825,Arsenal,1,defender,20.915000000000003,3.0,3.0,26.915000000000003,90.0,2,4,-10.0,16.915000000000003
+1157237,Christos Tzolis,9825,Arsenal,2,midfielder,11.15,0.7999999999999998,3.0,14.95,90.0,2,4,1.0,15.95
+1084981,Noni Madueke,9825,Arsenal,2,midfielder,9.824000000000002,1.9,2.5,14.224000000000002,75.0,2,4,1.0,15.224000000000002
+955406,William Saliba,9825,Arsenal,1,defender,5.425,3.0,1.5,9.925,44.0,0,0,5.0,14.925
+1635773,Max Dowman,9825,Arsenal,3,forward,9.850000000000001,4.1,0.5,14.450000000000001,15.0,0,0,0.0,14.450000000000001
+850354,Bruno Guimarães,9825,Arsenal,2,midfielder,6.856,3.0,1.5,11.356,44.0,0,0,2.5,13.856
+1105912,Riccardo Calafiori,9825,Arsenal,1,defender,4.775,1.8,0.8,7.375,24.0,0,0,5.0,12.375
+593118,Denzel Dumfries,8633,Real Madrid,1,defender,3.25,3.0,0.13333333333333333,6.383333333333334,4.0,0,0,5.0,11.383333333333333
+574645,Mikel Merino,9825,Arsenal,2,midfielder,0.472,1.9,0.8,3.1719999999999997,24.0,0,0,2.5,5.672
+710159,Ezri Konsa,9825,Arsenal,1,defender,8.764999999999999,3.0,1.5,13.264999999999999,46.0,2,4,-10.0,3.264999999999999
+1137667,Piero Hincapié,9825,Arsenal,1,defender,5.914999999999999,3.0,2.2,11.114999999999998,66.0,2,4,-10.0,1.1149999999999984
+276738,Antonio Rüdiger,8633,Real Madrid,1,defender,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0
+760712,Trent Alexander-Arnold,8633,Real Madrid,1,defender,1.9,3.0,0.03333333333333333,0.0,0.0,0,0,0.0,0.0
+776151,Ben White,9825,Arsenal,1,defender,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0
+844415,Éder Militão,8633,Real Madrid,1,defender,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0
+1190025,Álvaro Carreras,8633,Real Madrid,1,defender,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0
+1298907,Cristhian Mosquera,9825,Arsenal,1,defender,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0
+488139,Bernardo Silva,8633,Real Madrid,2,midfielder,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0
+818975,Eberechi Eze,9825,Arsenal,2,midfielder,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0
+1796908,Thiago Pitarch,8633,Real Madrid,2,midfielder,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0
+749736,Kai Havertz,9825,Arsenal,3,forward,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0
+750027,Brahim Díaz,8633,Real Madrid,3,forward,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0
+846033,Vinícius Júnior,8633,Real Madrid,3,forward,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0
+1406729,Endrick,8633,Real Madrid,3,forward,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0
+1610744,Carlos Espí,8633,Real Madrid,3,forward,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0

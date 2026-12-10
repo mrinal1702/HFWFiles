@@ -1,0 +1,44 @@
+player_name,player_id,team_name,position,stats_score,endowment_score,shootout_score,final_score
+Marlon Gomes,1396465,Shakhtar Donetsk,midfielder,59.04466666666668,11.0,0.0,70
+Yegor Nazaryna,728941,Shakhtar Donetsk,midfielder,43.46866666666666,11.0,0.0,54
+Mykola Matviyenko,656667,Shakhtar Donetsk,defender,35.6,10.0,0.0,46
+Alaa Ghram,1173774,Shakhtar Donetsk,defender,35.135000000000005,10.0,0.0,45
+Pedro Henrique,1259576,Shakhtar Donetsk,defender,33.19,10.0,0.0,43
+Alisson Santana,1503318,Shakhtar Donetsk,midfielder,28.678666666666665,11.0,0.0,40
+Gleiker Mendoza,1460572,Shakhtar Donetsk,midfielder,25.407333333333334,11.0,0.0,36
+Oleg Ocheretko,1192419,Shakhtar Donetsk,midfielder,23.348,11.0,0.0,34
+Vinícius Tobias,1314657,Shakhtar Donetsk,defender,23.225000000000005,10.0,0.0,33
+Luca Meirelles,1694887,Shakhtar Donetsk,forward,21.976666666666667,9.0,0.0,31
+Svetozar Marković,922722,Slovan Bratislava,defender,33.275,-5.0,0.0,28
+Nino Marcelli,1449716,Slovan Bratislava,midfielder,20.902666666666672,-1.0,0.0,20
+César Blackman,888966,Slovan Bratislava,defender,14.825,5.0,0.0,20
+Roman Čerepkai,1338948,Slovan Bratislava,forward,17.47,0.0,0.0,17
+Kenan Bajrič,315814,Slovan Bratislava,defender,18.91,-5.0,0.0,14
+Artur Gajdoš,1201843,Slovan Bratislava,midfielder,14.659333333333334,-1.0,0.0,14
+Cristian Martínez,727101,Slovan Bratislava,midfielder,9.906666666666666,2.5,0.0,12
+Sandro Cruz,1045565,Slovan Bratislava,defender,16.94,-5.0,0.0,12
+Peter Pokorný,951951,Slovan Bratislava,midfielder,10.782,-1.0,0.0,10
+Tigran Barseghyan,552700,Slovan Bratislava,forward,9.2,0.0,0.0,9
+Rahim Ibrahim,1239580,Slovan Bratislava,midfielder,10.012,-1.0,0.0,9
+Suleiman Camara,1206542,Slovan Bratislava,midfielder,9.728000000000002,-1.0,0.0,9
+Newerton,1516203,Shakhtar Donetsk,forward,7.726666666666667,0.0,0.0,8
+Adam Griger,1174724,Slovan Bratislava,forward,7.689999999999999,0.0,0.0,8
+Alexej Maroš,1557209,Slovan Bratislava,forward,7.383333333333334,0.0,0.0,7
+Prosper Obah,1530313,Shakhtar Donetsk,forward,5.723333333333333,0.0,0.0,6
+Dmytro Kryskiv,1189791,Shakhtar Donetsk,midfielder,2.723333333333333,2.5,0.0,5
+Lassina Traoré,850858,Shakhtar Donetsk,forward,5.163333333333333,0.0,0.0,5
+Isaque,1697412,Shakhtar Donetsk,midfielder,-0.3646666666666666,2.5,0.0,2
+Daiki Matsuoka,1023982,Slovan Bratislava,defender,4.305,-5.0,0.0,0
+Kevin Wimmer,264221,Slovan Bratislava,defender,0.0,0.0,0.0,0
+Oleksandr Karavaev,510843,Shakhtar Donetsk,defender,0.0,0.0,0.0,0
+Marlon Santos,540113,Shakhtar Donetsk,defender,0.0,0.0,0.0,0
+Samuel Kozlovský,949877,Slovan Bratislava,defender,0.0,0.0,0.0,0
+Valeriy Bondar,1024427,Shakhtar Donetsk,defender,0.0,0.0,0.0,0
+Irakli Azarovi,1067263,Shakhtar Donetsk,defender,0.0,0.0,0.0,0
+Sahmkou Camara,1513367,Slovan Bratislava,defender,0.0,0.0,0.0,0
+Róbert Tománek,1699700,Slovan Bratislava,defender,0.0,0.0,0.0,0
+Gabriel Carvalho,1637478,Shakhtar Donetsk,midfielder,0.0,0.0,0.0,0
+Leo Hofstädter,2093218,Slovan Bratislava,midfielder,0.0,0.0,0.0,0
+Lucas Ferreira,1699018,Shakhtar Donetsk,forward,0.0,0.0,0.0,0
+Shakhtar Donetsk Keepers,9728,Shakhtar Donetsk,goalkeeper,16.32,18.0,0.0,34
+Slovan Bratislava Keepers,6019,Slovan Bratislava,goalkeeper,23.72,0.0,0.0,24
