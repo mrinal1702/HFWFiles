@@ -1,0 +1,14 @@
+{
+  "competition_slug": "uefa-cl-2026-27",
+  "round_slug": "mw06",
+  "match_slug": "aek-athens-galatasaray",
+  "fotmob_match_id": 6106403,
+  "source_url": "https://www.fotmob.com/en-GB/matches/aek-athens-vs-galatasaray/2g2t3p#6106403:tab=stats",
+  "home_team": "AEK Athens",
+  "away_team": "Galatasaray",
+  "raw_json_path": "intermediates/AEKAthens_Vs_Galatasaray.json",
+  "final_points_path": "final-points.csv",
+  "validation_status": "validated",
+  "scoring_policy_version": "1.0",
+  "file_hashes": {}
+}

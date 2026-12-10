@@ -1,0 +1,14 @@
+{
+  "competition_slug": "uefa-cl-2026-27",
+  "round_slug": "mw06",
+  "match_slug": "barcelona-manchester-city",
+  "fotmob_match_id": 6106262,
+  "source_url": "https://www.fotmob.com/en-GB/matches/manchester-city-vs-barcelona/2eydul#6106262:tab=stats",
+  "home_team": "Barcelona",
+  "away_team": "Manchester City",
+  "raw_json_path": "intermediates/Barcelona_Vs_ManchesterCity.json",
+  "final_points_path": "final-points.csv",
+  "validation_status": "validated",
+  "scoring_policy_version": "1.0",
+  "file_hashes": {}
+}

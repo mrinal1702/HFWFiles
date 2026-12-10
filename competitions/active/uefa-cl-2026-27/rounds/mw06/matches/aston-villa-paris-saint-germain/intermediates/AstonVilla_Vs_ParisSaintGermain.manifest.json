@@ -1,0 +1,15 @@
+{
+  "match_id": 6106282,
+  "home_team": "Aston Villa",
+  "away_team": "Paris Saint-Germain",
+  "source_url": "https://www.fotmob.com/en-GB/matches/paris-saint-germain-vs-aston-villa/3c9nwd#6106282:tab=stats",
+  "json_path": "competitions/active/uefa-cl-2026-27/rounds/mw06/matches/aston-villa-paris-saint-germain/intermediates/AstonVilla_Vs_ParisSaintGermain.json",
+  "visual_links": {
+    "match_page": "https://www.fotmob.com/en-GB/matches/paris-saint-germain-vs-aston-villa/3c9nwd",
+    "stats_tab": "https://www.fotmob.com/en-GB/matches/paris-saint-germain-vs-aston-villa/3c9nwd#6106282:tab=stats",
+    "lineup_tab": "https://www.fotmob.com/en-GB/matches/paris-saint-germain-vs-aston-villa/3c9nwd#6106282:tab=lineups",
+    "commentary_tab": "https://www.fotmob.com/en-GB/matches/paris-saint-germain-vs-aston-villa/3c9nwd#6106282:tab=commentary",
+    "api_match_details": "https://www.fotmob.com/api/data/matchDetails?matchId=6106282"
+  },
+  "note": "visual_links are for browser viewing only; scoring uses the saved JSON file."
+}

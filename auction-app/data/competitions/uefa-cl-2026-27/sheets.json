@@ -742,6 +742,30 @@
       "gw": 6,
       "fotmob_match_id": 6106329,
       "file": "Villarreal_SabahFK_FinalPoints.csv"
+    },
+    {
+      "slug": "aek-athens-galatasaray",
+      "title": "AEK Athens vs Galatasaray",
+      "subtitle": "UEFA Champions League · Matchweek 6",
+      "gw": 6,
+      "fotmob_match_id": 6106403,
+      "file": "AEKAthens_Galatasaray_FinalPoints.csv"
+    },
+    {
+      "slug": "aston-villa-paris-saint-germain",
+      "title": "Aston Villa vs Paris Saint-Germain",
+      "subtitle": "UEFA Champions League · Matchweek 6",
+      "gw": 6,
+      "fotmob_match_id": 6106282,
+      "file": "AstonVilla_ParisSaintGermain_FinalPoints.csv"
+    },
+    {
+      "slug": "barcelona-manchester-city",
+      "title": "Barcelona vs Manchester City",
+      "subtitle": "UEFA Champions League · Matchweek 6",
+      "gw": 6,
+      "fotmob_match_id": 6106262,
+      "file": "Barcelona_ManchesterCity_FinalPoints.csv"
     }
   ]
 }

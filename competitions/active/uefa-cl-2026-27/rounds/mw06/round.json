@@ -32,6 +32,27 @@
       "home_team": "Villarreal",
       "away_team": "Sabah FK",
       "status": "scored"
+    },
+    {
+      "match_slug": "aek-athens-galatasaray",
+      "fotmob_match_id": 6106403,
+      "home_team": "AEK Athens",
+      "away_team": "Galatasaray",
+      "status": "scored"
+    },
+    {
+      "match_slug": "aston-villa-paris-saint-germain",
+      "fotmob_match_id": 6106282,
+      "home_team": "Aston Villa",
+      "away_team": "Paris Saint-Germain",
+      "status": "scored"
+    },
+    {
+      "match_slug": "barcelona-manchester-city",
+      "fotmob_match_id": 6106262,
+      "home_team": "Barcelona",
+      "away_team": "Manchester City",
+      "status": "scored"
     }
   ],
   "squad_lock_state": "locked",
